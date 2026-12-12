@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://avvanpardaz.github.io/avvan-mobile/sitemap.xml

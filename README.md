@@ -8,7 +8,7 @@
 
 فاکتور، مشتری، کالا و دخل‌وخرج را با یک اپلیکیشن فارسی و ساده مدیریت کنید.
 
-[**دریافت نسخه اندروید ↓**](https://github.com/avvanpardaz/avvan-mobile/releases/latest)　 ·　 [حساب آوان](https://my.avvanpardaz.ir)　 ·　 [راهنمای شروع](#شروع-در-سه-قدم)
+[**دریافت نسخه اندروید ↓**](https://github.com/avvanpardaz/avvan-mobile/releases/latest)　 ·　 [وب‌سایت آوان همراه](https://avvanpardaz.github.io/avvan-mobile/)　 ·　 [راهنمای شروع](#شروع-در-سه-قدم)
 
 **Android 7+　 |　 زبان فارسی　 |　 تاریخ شمسی**
 
@@ -95,7 +95,7 @@
 
 کسب‌وکارت، مرتب‌تر. روزت، ساده‌تر.
 
-[دریافت آوان همراه](https://github.com/avvanpardaz/avvan-mobile/releases/latest) · [حساب آوان](https://my.avvanpardaz.ir)
+[دریافت آوان همراه](https://github.com/avvanpardaz/avvan-mobile/releases/latest) · [وب‌سایت آوان همراه](https://avvanpardaz.github.io/avvan-mobile/)
 
 © آوان پرداز · تمامی حقوق محفوظ است.
 
