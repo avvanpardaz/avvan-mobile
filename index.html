@@ -1,1 +1,3979 @@
-<!doctype html><html lang="fa" dir="rtl" data-theme="dark"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#080f1c"/><meta name="description" content="با آوان همراه در اندروید فاکتور صادر کنید، چک و موجودی را پیگیری کنید و با حساب آوان به اطلاعات سازمان برسید. دفتر شخصی بدون حساب، تقویم شمسی و پشتیبان رمزگذاری‌شده."/><meta property="og:type" content="website"/><meta property="og:locale" content="fa_IR"/><meta property="og:title" content="آوان همراه | مدیریت کسب‌وکار در اندروید"/><meta property="og:description" content="مشتری، فروش و حساب‌ها روی گوشی. با حساب آوان به اطلاعات سازمان دسترسی داشته باشید یا با دفتر شخصی خود شروع کنید."/><meta property="og:url" content="https://avvanpardaz.github.io/avvan-mobile/"/><meta property="og:image" content="https://avvanpardaz.github.io/avvan-mobile/avvan-social-preview.png"/><meta name="twitter:card" content="summary_large_image"/><link rel="canonical" href="https://avvanpardaz.github.io/avvan-mobile/"/><link rel="icon" type="image/webp" href="avvan-logo.webp"/><link rel="preload" href="Kalameh-Regular.ttf" as="font" type="font/ttf" crossorigin/><link rel="preload" href="Kalameh-Bold.ttf" as="font" type="font/ttf" crossorigin/><title>آوان همراه | مدیریت کسب‌وکار در اندروید</title><meta name="referrer" content="no-referrer"/><meta name="color-scheme" content="dark light"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="دفتر روی گوشی و ابر سازمان در آوان همراه"/><link rel="preload" href="silver-wave.webp" as="image"/> <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"آوان همراه","url":"https://avvanpardaz.github.io/avvan-mobile/","applicationCategory":"BusinessApplication","operatingSystem":"Android 7+","inLanguage":"fa","image":"https://avvanpardaz.github.io/avvan-mobile/avvan-logo.webp","downloadUrl":"https://github.com/avvanpardaz/avvan-mobile/releases/latest","publisher":{"@type":"Organization","name":"آوان پرداز"}}</script> <style>@font-face{font-family:Kalameh;src:url(Kalameh-Regular.ttf)format("truetype");font-weight:400;font-display:swap}@font-face{font-family:Kalameh;src:url(Kalameh-Bold.ttf)format("truetype");font-weight:700;font-display:swap}:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--bg:#080f1c;--surface:#101b2c;--raised:#16243a;--text:#f0f4fc;--muted:#a8b9ce;--faint:#8194af;--line:#263750;--accent:#b5ccf6;--ink:#10203a;--green:#8bdbc0;--header:#080f1ce8;--shadow:#0007}:root[data-theme=light]{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--bg:#f5f7fc;--surface:#fff;--raised:#eaf0fa;--text:#172842;--muted:#526680;--faint:#60748d;--line:#d1dced;--accent:#345b98;--ink:#fff;--green:#197655;--header:#f5f7fce8;--shadow:#27426a1a}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{background:var(--bg);color:var(--text);margin:0;font-family:Kalameh,Tahoma,sans-serif;line-height:1.8}button,input,select{font:inherit}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{cursor:default}:is(a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible){outline:3px solid var(--accent);outline-offset:5px}svg{fill:none;stroke:currentColor;stroke-width:1.7px;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;width:24px;height:24px}.defs{width:0;height:0;position:absolute;overflow:hidden}.wrap{width:min(1180px,100% - 64px);margin:auto}.skip{z-index:100;background:var(--accent);color:var(--ink);border-radius:10px;padding:10px 24px;position:fixed;top:-80px;right:20px}.skip:focus{top:12px}p,h1,h2,h3{margin:0}p{color:var(--muted)}.eyebrow{color:var(--accent);align-items:center;gap:10px;font-size:14px;font-weight:700;display:flex}.eyebrow:before{content:"";background:currentColor;width:22px;height:2px}.button{border:1px solid var(--line);background:0 0;border-radius:14px;justify-content:center;align-items:center;gap:11px;min-height:52px;padding:11px 25px;font-weight:700;transition:transform .2s,background .2s;display:inline-flex}.button:hover{background:var(--raised);transform:translateY(-2px)}.button.primary{background:var(--accent);color:var(--ink);border-color:#0000;box-shadow:0 6px 24px #8baff21a}.button.primary:hover{filter:brightness(1.08)}.button.small{border-radius:11px;min-height:42px;padding:8px 18px;font-size:14px}.icon-button{border:1px solid var(--line);width:42px;height:42px;color:var(--text);background:0 0;border-radius:12px;justify-content:center;align-items:center;display:inline-flex}.icon-button:hover{background:var(--raised)}.brand{align-items:center;gap:12px;display:flex}.brand img{border-radius:13px;width:44px;height:44px}.brand b{font-size:23px;line-height:1}.brand small{color:var(--faint);letter-spacing:2.5px;margin-top:4px;font-size:10px;line-height:1.7;display:block}.site-header{z-index:20;border-bottom:1px solid var(--line);background:var(--header);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);position:sticky;top:0}.nav{justify-content:space-between;align-items:center;gap:28px;min-height:86px;display:flex}.nav-links{color:var(--muted);gap:30px;font-size:14px;display:flex}.nav-links a:hover{color:var(--text)}.nav-actions{align-items:center;gap:10px;display:flex}.mobile-menu,.theme-sun{display:none}[data-theme=light] .theme-sun{display:block}[data-theme=light] .theme-moon{display:none}.hero{border-bottom:1px solid var(--line);position:relative;overflow:hidden}.hero:before{content:"";pointer-events:none;background:radial-gradient(circle,#4a7fb830,#0000 66%);width:900px;height:900px;position:absolute;top:-240px;left:-190px}.hero:after{content:"";pointer-events:none;background-image:linear-gradient(#879ec405 1px,#0000 1px),linear-gradient(90deg,#879ec405 1px,#0000 1px);background-size:74px 74px;position:absolute;inset:0;-webkit-mask-image:linear-gradient(270deg,#0000,#000);mask-image:linear-gradient(270deg,#0000,#000)}.hero-grid{z-index:1;grid-template-columns:1.08fr 1fr;align-items:center;gap:50px;min-height:744px;padding-top:62px;padding-bottom:64px;display:grid;position:relative}.pill{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:30px;align-items:center;gap:9px;padding:5px 12px;font-size:12px;display:inline-flex}.status-dot{background:var(--green);border-radius:100%;width:6px;height:6px;box-shadow:0 0 10px #8bdbc033}.hero h1{letter-spacing:-2px;margin:25px 0 23px;font-size:clamp(48px,5.7vw,78px);font-weight:700;line-height:1.32}.silver{background:linear-gradient(120deg,#7489af,#e4edff 48%,#99b7e5);color:#0000;-webkit-background-clip:text;background-clip:text}[data-theme=light] .silver{background-image:linear-gradient(100deg,#1f3d6d,#517fb7,#244573)}.hero-buttons{flex-wrap:wrap;gap:12px;margin:30px 0 19px;display:flex}.hero-meta{color:var(--faint);flex-wrap:wrap;align-items:center;gap:17px;font-size:12px;display:flex}.hero-meta span{align-items:center;gap:6px;display:flex}.hero-meta svg{width:15px;height:15px}.hero-proof{border-top:1px solid var(--line);align-items:center;gap:22px;max-width:445px;margin-top:40px;padding-top:23px;display:flex}.proof-mark{background:var(--raised);width:39px;height:39px;color:var(--accent);border-radius:11px;place-items:center;display:grid}.hero-proof p{font-size:12px}.hero-proof strong{font-size:14px;display:block}.phone-stage{perspective:1100px;isolation:isolate;direction:rtl;justify-content:center;display:flex;position:relative}.orbit{z-index:-1;border:1px solid #8eaadb1c;border-radius:50%;position:absolute;inset:60px -30px;transform:rotate(-24deg)}.orbit.two{inset:20px 30px;transform:rotate(28deg)}.phone{--p-bg:#0c1525;--p-panel:#15233a;--p-text:#eef4ff;--p-muted:#9fb1ca;--p-line:#293b55;--p-accent:#b5ccf6;--p-on:#11233e;width:304px;min-width:304px;height:598px;box-shadow:0 40px 90px var(--shadow), 0 0 0 1px #8ea5c04a;background:linear-gradient(135deg,#667991,#26354e 26%,#0d1627 56%,#64718a);border-radius:46px;padding:10px;transition:transform .4s;position:relative;overflow:hidden;transform:rotate(-5deg)}.phone:hover{transform:rotate(-2deg)}.phone[data-mode=light]{--p-bg:#f4f7fc;--p-panel:#fff;--p-text:#172842;--p-muted:#526680;--p-line:#d5dfed;--p-on:#fff}.phone-screen{background:var(--p-bg);height:100%;color:var(--p-text);border-radius:36px;flex-direction:column;display:flex;position:relative;overflow:hidden}.status{direction:ltr;flex-shrink:0;justify-content:space-between;align-items:center;height:40px;padding:4px 25px 0;font-family:Arial,sans-serif;font-size:10px;display:flex;position:relative}.status:after{content:"";background:#060b13;border-radius:20px;width:75px;height:17px;position:absolute;top:9px;left:50%;transform:translate(-50%)}.status-bars{letter-spacing:2px}.phone-head{justify-content:space-between;align-items:center;padding:14px 20px 12px;display:flex}.phone-head small{color:var(--p-muted);font-size:10px;display:block}.phone-head img{border-radius:10px;width:33px;height:33px}.demo-view{scrollbar-width:none;flex:1;min-height:0;padding:0 16px;display:none;overflow:auto}.demo-view.active{display:block}.balance-card{color:#eef4ff;background:linear-gradient(135deg,#314e78,#1d365b);border:1px solid #6d8ab455;border-radius:21px;padding:18px 16px}.balance-card p{color:#c5d7ee;font-size:10px}.balance-card strong{letter-spacing:-.7px;margin:7px 0;font-size:29px;display:block}.balance-card strong small{letter-spacing:0;font-size:11px;font-weight:400}.balance-card .up{color:#b1edda;align-items:center;gap:5px;font-size:9px;display:flex}.mini-chart{stroke-width:2.1px;color:#b6d5ff;fill:none;width:100%;height:43px;margin-top:9px}.mini-actions{grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0;display:grid}.mini-actions button{color:var(--p-text);background:0 0;border:0;flex-direction:column;align-items:center;gap:6px;min-height:56px;padding:0;font-size:10px;display:flex}.mini-actions i{background:var(--p-panel);border:1px solid var(--p-line);width:37px;height:37px;color:var(--p-accent);border-radius:13px;place-items:center;font-style:normal;display:grid}.mini-actions svg{width:19px;height:19px}.mini-title{justify-content:space-between;align-items:center;margin:16px 0 10px;font-size:11px;display:flex}.mini-title span{color:var(--p-muted);font-size:9px}.mini-row{border-bottom:1px solid var(--p-line);align-items:center;gap:9px;padding:10px 0;font-size:10px;display:flex}.mini-row:last-child{border:0}.mini-row .avatar{background:var(--p-panel);width:30px;height:30px;color:var(--p-accent);border-radius:10px;place-items:center;font-size:11px;display:grid}.mini-row .description{flex:1}.mini-row small{color:var(--p-muted);margin-top:1px;font-size:8px;display:block}.mini-row .green{color:#85c9af}.phone-tabs{background:var(--p-panel);border-top:1px solid var(--p-line);flex-shrink:0;justify-content:space-between;padding:10px 10px 13px;display:flex}.phone-tabs button{color:var(--p-muted);background:0 0;border:0;border-radius:9px;flex-direction:column;align-items:center;gap:3px;min-width:58px;min-height:43px;font-size:8px;display:flex}.phone-tabs button[aria-selected=true]{color:var(--p-accent);background:color-mix(in srgb, var(--p-accent) 8%, transparent)}.phone-tabs svg{width:19px;height:19px}.float-card{background:var(--surface);border:1px solid var(--line);min-width:182px;box-shadow:0 15px 40px var(--shadow);z-index:2;border-radius:16px;align-items:center;gap:12px;padding:13px 16px;font-size:12px;display:flex;position:absolute}.float-card i{background:var(--raised);width:36px;height:36px;color:var(--accent);border-radius:11px;place-items:center;font-style:normal;display:grid}.float-card small{color:var(--faint);margin-top:3px;font-size:10px;display:block}.float-one{top:86px;left:-9px;transform:rotate(4deg)}.float-two{bottom:115px;right:-28px;transform:rotate(4deg)}.demo-note{color:var(--faint);text-align:center;font-size:11px;position:absolute;bottom:-31px;left:0;right:0}.demo-notice{background:var(--p-panel);color:var(--p-muted);border-radius:9px;margin-bottom:10px;padding:5px 9px;font-size:9px}.invoice-person{background:var(--p-panel);border:1px solid var(--p-line);border-radius:13px;justify-content:space-between;align-items:center;margin-bottom:12px;padding:12px;font-size:11px;display:flex}.invoice-person small{color:var(--p-muted);font-size:9px}.demo-item{background:var(--p-panel);border:1px solid var(--p-line);border-radius:13px;padding:12px}.demo-item h4{margin:0 0 4px;font-size:12px}.demo-item p{color:var(--p-muted);font-size:9px}.qty-row{justify-content:space-between;align-items:center;margin-top:15px;font-size:11px;display:flex}.qty-buttons{direction:ltr;align-items:center;gap:12px;display:flex}.qty-buttons button{background:var(--p-bg);border:1px solid var(--p-line);width:29px;height:29px;color:var(--p-accent);border-radius:9px;font-family:Arial;font-size:17px}.demo-total{border-top:1px solid var(--p-line);justify-content:space-between;margin:18px 0 12px;padding-top:12px;font-size:11px;display:flex}.demo-total strong{color:var(--p-accent);font-size:16px}.demo-confirm{background:var(--p-accent);width:100%;color:var(--p-on);border:0;border-radius:11px;padding:9px;font-size:11px;font-weight:700}.demo-message{min-height:36px;margin-top:9px;color:var(--p-muted)!important;font-size:9px!important}.demo-calendar-title{justify-content:space-between;align-items:center;padding:13px 0;font-size:13px;display:flex}.demo-calendar-title svg{width:18px;height:18px;color:var(--p-accent)}.calendar-grid{direction:rtl;grid-template-columns:repeat(7,1fr);gap:3px;display:grid}.calendar-grid span,.calendar-grid button{place-items:center;min-height:27px;font-size:10px;display:grid}.calendar-grid button{color:var(--p-text);background:0 0;border:0;border-radius:9px}.calendar-grid .weekday{color:var(--p-muted);font-size:8px}.calendar-grid .chosen{background:var(--p-accent);color:var(--p-on)}.calendar-grid .today{box-shadow:inset 0 0 0 1px var(--p-accent)}.calendar-event{background:var(--p-panel);border-right:2px solid var(--p-accent);border-radius:12px;margin-top:16px;padding:11px;font-size:10px}.calendar-event small{color:var(--p-muted);margin-top:3px;font-size:9px;display:block}.trust-strip{border-bottom:1px solid var(--line);grid-template-columns:repeat(4,1fr);gap:20px;padding:28px 0;display:grid}.trust-item{color:var(--muted);justify-content:center;align-items:center;gap:12px;font-size:13px;display:flex}.trust-item svg{color:var(--accent);width:22px;height:22px}.section{padding-top:100px;padding-bottom:100px;scroll-margin-top:10px}.section-head{justify-content:space-between;align-items:flex-end;gap:35px;margin-bottom:40px;display:flex}.section h2{letter-spacing:-.8px;margin:10px 0;font-size:clamp(29px,3.4vw,43px);line-height:1.5}.section-head>p{max-width:370px;font-size:15px}.features{grid-template-columns:repeat(3,1fr);gap:18px;display:grid}.feature{border:1px solid var(--line);background:var(--surface);border-radius:23px;padding:27px;transition:transform .25s,border-color .25s;position:relative;overflow:hidden}.feature:hover{border-color:var(--faint);transform:translateY(-5px)}.feature i{border:1px solid var(--line);background:var(--raised);width:47px;height:47px;color:var(--accent);border-radius:15px;place-items:center;font-style:normal;display:grid}.feature .number{letter-spacing:2px;color:var(--faint);font-family:Arial,sans-serif;font-size:11px;position:absolute;top:28px;left:26px}.feature h3{margin:21px 0 8px;font-size:20px}.feature p{font-size:14px;line-height:1.95}.feature-tags{flex-wrap:wrap;gap:6px;margin-top:23px;display:flex}.feature-tags span{border:1px solid var(--line);color:var(--muted);border-radius:20px;padding:3px 10px;font-size:10px}.workflow{background:var(--surface);border-block:1px solid var(--line)}.workflow-grid{grid-template-columns:.95fr 1fr;align-items:center;gap:90px;display:grid}.workflow h2{max-width:380px}.workflow-copy>p{max-width:400px;margin:18px 0 28px;font-size:16px}.steps{flex-direction:column;gap:0;display:flex}.step{gap:20px;padding-bottom:30px;display:flex;position:relative}.step:last-child{padding-bottom:0}.step:not(:last-child):before{content:"";background:var(--line);width:1px;position:absolute;top:47px;bottom:6px;right:20px}.step .count{border:1px solid var(--line);width:42px;height:42px;color:var(--accent);background:var(--raised);border-radius:13px;flex-shrink:0;place-items:center;font-size:18px;display:grid}.step h3{margin:1px 0 5px;font-size:18px}.step p{max-width:355px;font-size:14px}.step a{text-underline-offset:5px;color:var(--accent);text-decoration:underline}.workflow-link{color:var(--accent);align-items:center;gap:10px;font-size:13px;display:inline-flex}.workflow-link svg{width:18px}.appearance{grid-template-columns:1fr 1fr;align-items:center;gap:75px;display:grid}.appearance-panel{background:linear-gradient(135deg, var(--raised), var(--surface));border:1px solid var(--line);border-radius:27px;padding:34px}.preview-card{background:var(--p-panel,#15233a);max-width:340px;color:var(--p-text,#eef4ff);border:1px solid var(--p-line,#293b55);border-radius:20px;margin:auto;padding:25px;transition:background .2s,color .2s;box-shadow:0 22px 40px #0002}.preview-card small{color:var(--p-muted,#9fb1ca);font-size:12px}.preview-card strong{margin:10px 0;font-size:30px;display:block}.preview-card strong span{font-size:12px;font-weight:400}.preview-card .preview-bar{align-items:center;gap:8px;margin-top:20px;display:flex}.preview-bar b{background:var(--p-line,#293b55);border-radius:5px;flex:1;height:5px;position:relative}.preview-bar b:after{content:"";background:var(--p-accent,#b5ccf6);border-radius:5px;width:65%;height:5px;position:absolute;top:0;right:0}.preview-bar span{color:var(--p-muted,#9fb1ca);font-size:10px}.preview-card .sample{color:var(--p-muted,#9fb1ca);margin-top:16px;font-size:9px;display:block}.mode-picker{background:var(--raised);border:1px solid var(--line);border-radius:13px;gap:6px;width:fit-content;margin-top:23px;padding:5px;display:flex}.mode-picker button{color:var(--muted);background:0 0;border:0;border-radius:9px;align-items:center;gap:8px;min-height:36px;padding:6px 18px;font-size:13px;display:flex}.mode-picker svg{width:17px;height:17px}.mode-picker button[aria-pressed=true]{background:var(--surface);color:var(--text);box-shadow:0 3px 8px var(--shadow)}.swatches{flex-wrap:wrap;gap:12px;margin:25px 0 12px;display:flex}.swatches button{border:3px solid var(--bg);background:var(--swatch);width:36px;height:36px;box-shadow:0 0 0 1px var(--line);border-radius:50%;transition:transform .2s}.swatches button[aria-pressed=true]{box-shadow:0 0 0 2px var(--accent);transform:scale(1.08)}.palette-label{color:var(--faint);font-size:12px}.appearance-copy>p{max-width:430px;font-size:16px}.appearance-note{color:var(--faint);justify-content:center;align-items:center;gap:7px;margin-top:23px;font-size:11px;display:flex}.appearance-note svg{width:15px;height:15px}.independent{border:1px solid var(--line);background:var(--surface);border-radius:28px;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:40px;display:grid}.independent h2{font-size:31px}.independent p{font-size:14px}.account-options{grid-template-columns:1fr 1fr;gap:12px;display:grid}.account-option{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:23px 17px}.account-option svg{color:var(--accent);margin-bottom:11px}.account-option h3{margin-bottom:7px;font-size:16px}.account-option p{font-size:12px}.small-note{color:var(--faint);text-align:center;grid-column:1/-1;font-size:11px}.faq{grid-template-columns:.75fr 1.25fr;gap:100px;display:grid}.faq-intro p{max-width:320px;font-size:15px}.faq-list details{border-bottom:1px solid var(--line)}.faq-list details:first-child{border-top:1px solid var(--line)}summary{cursor:pointer;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:16px;font-weight:700;list-style:none;display:flex}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--faint);font-family:Arial;font-size:23px;font-weight:400}details[open] summary:after{content:"−"}details p{padding:0 0 22px;font-size:14px;line-height:2}.download-block{text-align:center;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 0, #466da436, transparent 70%), var(--surface);border-radius:30px;padding:60px 24px;position:relative;overflow:hidden}.download-block img{border-radius:21px;width:72px;height:72px;margin-bottom:10px;box-shadow:0 12px 35px #0003}.download-block h2{margin:5px 0 10px;font-size:clamp(29px,4vw,45px)}.download-block p{margin-bottom:25px;font-size:15px}.download-block .download-caption{color:var(--faint);margin-top:14px;margin-bottom:0;font-size:11px}.download-secondary{width:fit-content;color:var(--muted);text-underline-offset:5px;margin:20px auto 0;font-size:12px;text-decoration:underline;display:block}.footer{border-top:1px solid var(--line);color:var(--faint);justify-content:space-between;align-items:center;gap:24px;margin-top:80px;padding:30px 0 37px;font-size:12px;display:flex}.footer .brand img{border-radius:10px;width:35px;height:35px}.footer .brand b{color:var(--text);font-size:18px}.footer-links{gap:25px;display:flex}.footer a:hover{color:var(--text)}.bottom-download{display:none}.reveal{animation:.7s both appear}@keyframes appear{0%{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@media (min-width:1450px){.hero-grid{min-height:780px}.phone-stage{transform:scale(1.05)}}@media (max-width:1050px){.wrap{width:calc(100% - 48px)}.nav-links{gap:19px}.hero-grid{gap:15px}.hero h1{font-size:59px}.float-one{top:57px;left:-10px}.float-two{bottom:84px;right:-2px}.float-card{min-width:155px;padding:10px;font-size:10px}.float-card i{width:30px;height:30px}.hero-copy>p{font-size:16px}.hero-proof{gap:13px}.hero-proof strong{font-size:12px}.workflow-grid{gap:50px}.appearance{gap:40px}.faq{gap:50px}.independent{gap:30px}}@media (max-width:800px){.nav{gap:15px;min-height:75px}.nav .brand b{font-size:21px}.nav .brand img{width:39px;height:39px}.nav-links{gap:17px;font-size:12px}.nav .button.small{display:none}.hero-grid{text-align:center;grid-template-columns:1fr;padding-top:47px;padding-bottom:75px}.hero-copy{flex-direction:column;align-items:center;display:flex}.hero h1{margin:21px 0;font-size:64px}.hero-copy>p{max-width:490px}.hero-buttons,.hero-meta{justify-content:center}.hero-proof{justify-content:center;width:100%;margin-top:27px;padding-top:19px}.phone-stage{width:400px;max-width:100%;margin:32px auto 0}.phone{transform:rotate(-3deg)}.float-one{top:85px;left:-5px}.float-two{bottom:95px;right:-5px}.trust-strip{grid-template-columns:1fr 1fr;gap:24px;padding:30px 0}.trust-item{font-size:12px}.section{padding-top:72px;padding-bottom:72px}.section-head{margin-bottom:28px;display:block}.section-head>p{max-width:500px;margin-top:14px}.features{grid-template-columns:repeat(2,1fr)}.feature{padding:23px}.feature h3{font-size:18px}.feature p{font-size:13px}.workflow-grid{grid-template-columns:1fr;gap:35px}.workflow h2{max-width:none}.workflow-copy>p{max-width:520px;margin:12px 0 20px}.steps{max-width:550px}.step p{max-width:none}.appearance{grid-template-columns:1fr;gap:35px}.appearance-copy{order:-1}.appearance-copy>p{max-width:550px}.appearance-panel{padding:30px}.independent{grid-template-columns:1fr;gap:25px;padding:28px}.faq{grid-template-columns:1fr;gap:27px}.faq-intro p{max-width:none}.footer{flex-wrap:wrap}.footer>p{text-align:center;order:3;width:100%}.footer-links{margin-right:auto}}@media (max-width:480px){.wrap{width:calc(100% - 36px)}.nav{min-height:70px}.brand small{letter-spacing:1.7px;font-size:8px}.brand{gap:9px}.nav-links{background:var(--surface);border-bottom:1px solid var(--line);justify-content:space-around;padding:20px;font-size:14px;display:none;position:absolute;top:69px;left:0;right:0}.nav-links.open{display:flex}.mobile-menu{display:inline-flex}.nav-actions{gap:7px}.icon-button{width:38px;height:38px}.hero-grid{padding-top:35px;padding-bottom:65px}.hero h1{letter-spacing:-1px;font-size:49px;line-height:1.4}.hero-copy>p{max-width:330px;font-size:15px}.pill{font-size:11px}.hero-buttons{gap:9px;margin-top:25px}.hero-buttons .button{min-height:49px;padding:10px 17px;font-size:14px}.hero-buttons svg{width:19px}.hero-meta{gap:11px;font-size:10px}.hero-proof{gap:10px}.hero-proof strong{font-size:11px}.hero-proof p{font-size:10px}.proof-mark{flex-shrink:0;width:31px;height:31px}.proof-mark svg{width:19px}.phone-stage{transform-origin:top;width:340px;margin-top:33px;margin-bottom:-33px;transform:scale(.94)}.float-card{border-radius:12px;min-width:140px;padding:10px;font-size:10px}.float-card small{font-size:8px}.float-one{top:87px;left:-9px}.float-two{bottom:81px;right:-9px}.orbit{inset:90px 0}.float-card i{width:26px;height:26px}.float-card svg{width:17px;height:17px}.trust-strip{gap:19px 10px;padding:26px 0}.trust-item{justify-content:flex-start;gap:8px;font-size:11px}.trust-item svg{width:19px}.section{padding-top:58px;padding-bottom:58px}.section h2{font-size:28px}.section-head>p{font-size:14px}.features{grid-template-columns:1fr;gap:12px}.feature{padding:23px}.feature h3{margin-top:17px;font-size:20px}.feature p{font-size:14px}.feature-tags{margin-top:18px}.feature i{width:43px;height:43px}.eyebrow{font-size:12px}.appearance-panel,.preview-card{padding:22px}.swatches{gap:13px}.swatches button{width:34px;height:34px}.independent{gap:22px;padding:23px}.independent h2{font-size:25px}.account-options{gap:9px}.account-option{padding:17px 12px}.account-option h3{font-size:14px}.account-option p{font-size:11px}.small-note{text-align:right}.faq-list summary{padding:18px 0;font-size:14px}.faq-list p{font-size:13px}.download-block{padding:37px 20px}.download-block p{font-size:14px}.download-block h2{font-size:29px}.footer{margin-top:55px;padding-bottom:100px}.footer-links{gap:16px;font-size:11px}.footer .brand b{font-size:16px}.bottom-download{padding:11px 18px max(11px, env(safe-area-inset-bottom));background:var(--header);border-top:1px solid var(--line);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);z-index:15;justify-content:space-between;align-items:center;gap:15px;transition:transform .25s;display:flex;position:fixed;bottom:0;left:0;right:0;transform:translateY(110%)}.bottom-download.visible{transform:none}.bottom-download b{font-size:14px;display:block}.bottom-download small{color:var(--muted);font-size:10px}.bottom-download .button{min-height:43px;padding:9px 20px;font-size:13px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{transition:none!important;animation:none!important}.phone,.phone:hover{transform:none}}:root{--bg:#070e1b;--surface:#0e192c;--raised:#14243d;--muted:#afbed5;--faint:#93a9c6;--accent:#b8d5ff;--line:#26364d;--header:#070e1be6;--shimmer:#d9e7ff;--brand:#335faf;--ink:#091a34}:root[data-theme=light]{--shimmer:#375f9b;--faint:#526884;--brand:#23589a}[hidden]{display:none!important}.wrap{width:min(1160px,100% - 72px)}.nav{min-height:79px}.brand{gap:11px}.brand small{letter-spacing:2.45px;color:var(--muted);font-size:9px}.brand b{font-size:22px}.nav-links{gap:28px;font-size:15px}.nav-actions .button.small{background:var(--raised);color:var(--accent);border-color:var(--line)}.icon-button,.nav .button.small{border-radius:13px}.icon-button svg{width:20px;height:20px}.hero{isolation:isolate;background:radial-gradient(65% 80% at 27% 47%, #1b355a4f, transparent), var(--bg)}.hero:before{mix-blend-mode:screen;opacity:.95;background:url(silver-wave.webp) 0 52%/100% 100% no-repeat;width:auto;height:auto;inset:0 25% 0 0}.hero:after{display:none}[data-theme=light] .hero:before{mix-blend-mode:multiply;filter:invert()hue-rotate(180deg);opacity:.73}[data-theme=light] .hero{background:var(--bg)}.hero-grid{min-height:700px;max-height:unset;grid-template-columns:1.15fr 1fr;gap:56px;padding-block:42px 54px}.hero h1{letter-spacing:-1.5px;margin:22px 0 20px;font-size:clamp(50px,5.1vw,73px);line-height:1.43}.silver{background-image:linear-gradient(113deg,#89b0f0 2%,#d6e6ff 46%,#afc5e5 91%)}.hero-copy>p{max-width:465px;font-size:18px;line-height:1.98}.news-link{color:var(--muted);align-items:center;gap:11px;font-size:14px;display:inline-flex}.news-link b{color:var(--accent);border-inline-end:1px solid var(--line);padding-inline-end:11px}.news-link .status-dot{width:7px;height:7px;box-shadow:0 0 0 5px #8bdbc014}.news-link svg{width:16px;height:16px;color:var(--accent);transition:transform .2s}.news-link:hover svg{transform:translate(-4px)}.hero-buttons{align-items:center;margin:32px 0 20px}.hero-buttons .button,.install-actions .button{border-radius:15px;min-height:55px;font-size:16px}.button svg{width:21px;height:21px}.hero-buttons .primary,.install-actions .primary{color:#0a213e;background:linear-gradient(122deg,#9ec4ff,#dfebff);box-shadow:0 12px 38px #547fc321,inset 0 1px #fff7}.hero-buttons .secondary{color:var(--text);background:var(--surface)}[data-theme=light] .hero-buttons .primary,[data-theme=light] .install-actions .primary{color:#fff;background:linear-gradient(132deg,#245896,#163969)}.hero-meta{gap:13px;font-size:14px}.hero-meta i{background:var(--faint);border-radius:50%;width:3px;height:3px}.hero-meta bdi{color:var(--muted);font-weight:700}.phone-stage{scroll-margin-top:16px}.phone{background:linear-gradient(135deg,#eef5ff 0,#46536b 11%,#a9b8d4 33%,#1d2735 59%,#4b6283 76%,#cddbf4 96%);border-radius:47px;width:300px;min-width:300px;height:580px;padding:7px;overflow:visible;transform:rotate(-4.5deg);box-shadow:inset 0 0 0 2px #c9dbf47d,inset 0 0 0 4px #171f2d,1px 1px 0 1px #465568,4px 7px #1b273b,10px 30px 64px #0006}.phone:hover,.phone:focus-within{transform:rotate(0)}.phone-screen{border-radius:40px;box-shadow:0 0 0 2px #030915}.status{height:33px}.phone-head{padding:6px 17px 10px}.phone-head small{font-size:11px}.phone-head b{font-size:17px}.balance-card{background:linear-gradient(121deg,#274974,#172c4b);border-radius:17px;padding:14px 14px 8px}.balance-card>p,.balance-card .up{font-size:11px}.balance-card strong{margin:0 0 4px;font-size:25px}.mini-chart{height:37px;margin-top:4px;display:block}.mini-actions{margin:13px 0}.mini-actions button{gap:3px;font-size:11px}.mini-title{margin:8px 0 3px;font-size:12px;font-weight:700}.mini-row{padding:7px 0;font-size:11px}.mini-row small,.mini-title span{font-size:10px}.mini-row strong{font-size:11px}.mini-row .avatar{width:31px;height:31px}.mini-row .avatar svg{width:17px;height:17px}.demo-note{font-size:12px;bottom:-40px}.phone-tabs{gap:2px;padding:7px 11px 10px}.phone-tabs button{justify-content:center;gap:1px;padding:4px;font-size:10px}.phone-tabs button[aria-selected=true]{background:color-mix(in srgb, var(--p-accent) 12%, transparent)}.demo-view{padding:0 15px}.demo-notice{font-size:11px}.demo-item p,.invoice-person small,.demo-message{font-size:11px!important}.demo-confirm,.invoice-person,.demo-item h4{font-size:13px}.qty-buttons button{width:35px;height:35px}.qty-buttons button:disabled{opacity:.45}.calendar-grid button{min-height:31px;font-size:12px}.calendar-event small{font-size:10px}.org-box{border:1px solid var(--p-line);background:var(--p-panel);border-radius:14px;margin-bottom:17px;padding:15px}.org-box>div{justify-content:space-between;font-size:13px;display:flex}.org-box strong{color:var(--p-accent)}.org-box progress{width:100%;height:8px;accent-color:var(--p-accent);margin:11px 0;display:block}.org-box small{color:var(--p-muted);font-size:11px}.sync-tip{color:var(--p-accent);align-items:center;gap:9px;margin-top:12px;font-size:11px;display:flex}.sync-tip svg{width:19px}.phone[data-mode=light] .green{color:#146c4a}.trust-item{font-size:15px}.trust-strip{padding-block:27px}.workspace{border-bottom:1px solid var(--line);grid-template-columns:1fr 1.06fr;align-items:center;gap:80px;display:grid}.space-copy>p{max-width:450px;font-size:16px;line-height:2.05}.space-picker{border:1px solid var(--line);background:var(--surface);border-radius:15px;gap:5px;width:max-content;margin-top:26px;padding:5px;display:flex}.space-picker button{color:var(--muted);background:0 0;border:0;border-radius:11px;align-items:center;gap:9px;padding:10px 19px;font-size:14px;font-weight:700;display:inline-flex}.space-picker svg{width:19px;height:19px}.space-picker button[aria-pressed=true]{background:var(--accent);color:var(--ink)}.guide{border:1px solid var(--line);background:radial-gradient(75% 105% at 90% 10%, #4877ba1c, transparent), var(--surface);border-radius:25px;min-height:318px;padding:31px 37px}.guide-header{border-bottom:1px solid var(--line);align-items:center;gap:12px;padding-bottom:16px;display:flex}.guide-header h3{font-size:21px}.guide-header svg{color:var(--accent)}.guide-header small{color:var(--muted);margin-inline-start:auto;font-size:13px}.guide ol{counter-reset:step;margin:19px 0 0;padding:0;list-style:none}.guide li{counter-increment:step;color:var(--muted);padding-inline-start:31px;font-size:15px;line-height:1.95;position:relative}.guide li:not(:last-child){margin-bottom:15px}.guide li:before{content:counter(step, persian);color:var(--accent);font-weight:700;position:absolute;top:0;right:0}.guide li b{color:var(--text)}.guide article+article:not([hidden]){margin-top:0}.section{padding-block:88px}.section h2{letter-spacing:-.35px}.section-head{align-items:center}.section-head p{font-size:16px}.features{gap:16px}.feature{background:linear-gradient(130deg, transparent, var(--surface));border-radius:21px;padding:27px 29px}.feature i{border-radius:14px}.feature p{font-size:15px}.feature-tags span{font-size:12px}.feature-tags{margin-top:19px}.feature h3{font-size:22px}.step h3{font-size:20px}.step p,.faq-list details p{font-size:15px}.faq-list summary{font-size:17px}.workflow-link{font-size:15px}.safe-copy{border:1px solid var(--line);background:linear-gradient(110deg, #29568a21, transparent), var(--surface);border-radius:24px;align-items:center;gap:25px;padding:35px 38px;display:flex}.lock-mark{color:var(--accent);background:var(--raised);border-radius:21px;flex:none;place-items:center;width:76px;height:76px;display:grid}.lock-mark svg{width:37px;height:37px}.safe-copy p{max-width:685px;font-size:15px;line-height:2}.safe-copy h2{margin:0 0 5px;font-size:24px}.safe-copy .button{white-space:nowrap;color:var(--accent);margin-inline-start:auto;padding-inline:18px;font-size:14px}.appearance-panel{background:radial-gradient(ellipse at center, #4171b135, transparent 75%), var(--surface)}.appearance-copy .palette-label,.appearance-note{font-size:14px}.mode-picker button{min-height:41px;font-size:15px}.swatches{gap:16px}.swatches button{width:39px;height:39px}.preview-card .sample,.preview-bar span{font-size:12px}.preview-card small{font-size:15px}.preview-card strong{font-size:34px}.preview-card{max-width:385px}.download-block{text-align:right;background:linear-gradient(to left, var(--surface) 15%, transparent), url(silver-wave.webp) center left/68% 127% no-repeat, var(--surface);background-blend-mode:normal, screen, normal;justify-content:space-between;align-items:center;gap:34px;padding:48px 75px;display:flex}.download-block h2{font-size:37px;line-height:1.5}.download-block .install-main>img{border-radius:16px;width:60px;height:60px;margin:0 0 14px;display:block}.download-block .install-main p{margin:0 0 19px;font-size:16px}.install-actions{flex-wrap:wrap;gap:11px;display:flex}.install-actions .button{background-color:var(--raised);color:var(--text);padding-inline:21px}.install-actions .button.primary{color:var(--ink)}.install-actions .button:hover{filter:brightness(1.1)}.download-secondary{color:var(--accent);align-items:center;gap:8px;margin:19px 0 0;font-size:14px;text-decoration:none;display:inline-flex}.download-secondary svg{width:16px;height:16px}.scan{text-align:center}.scan b,.scan span{display:block}.scan b{font-size:17px}.scan span{color:var(--muted);font-size:14px}.scan img{border-radius:16px;width:164px;height:164px;margin:0 auto 12px;display:block}.install-main #copy-note{color:var(--accent);margin:12px 0 0;font-size:14px}.install-main #copy-note:empty{display:none}#copy-note input{background:var(--raised);border:1px solid var(--line);width:360px;max-width:100%;color:var(--text);border-radius:8px;padding:6px;display:block}.footer{margin-top:66px;padding-block:30px;font-size:14px}.footer>.brand{flex-shrink:0}@media (min-width:1440px){.hero-grid{min-height:765px}.phone-stage{transform:scale(1.06)}.hero:before{right:32%}}@media (max-width:1050px){.wrap{width:calc(100% - 54px)}.nav-links{gap:17px;font-size:14px}.nav{gap:18px}.workspace{gap:44px}.hero-grid{grid-template-columns:1.13fr 1fr;gap:20px;min-height:678px}.hero h1{font-size:clamp(43px,5.3vw,54px)}.hero-copy>p{font-size:17px}.hero-buttons .button{padding-inline:18px;font-size:15px}.guide{padding:25px}.safe-copy{gap:17px;padding:32px}.download-block{padding:46px 56px}.faq{gap:48px}.lock-mark{width:58px;height:58px}.nav-actions .button.small{display:none}}@media (max-width:800px){.wrap{width:calc(100% - 48px)}.nav-links{background:var(--surface);border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:flex-start;gap:9px 24px;padding:19px 25px;display:none;position:absolute;inset:74px 0 auto}.nav-links.open{display:flex}.mobile-menu,.nav-actions .button.small{display:inline-flex}.hero-grid{grid-template-columns:1fr;gap:15px;padding:43px 0 76px}.hero h1{margin-block:14px 15px;font-size:clamp(44px,8.4vw,63px)}.hero:before{background-size:cover;inset:35% -11% 0 -8%}.hero-buttons{margin-block:21px 15px}.hero-copy>p{max-width:480px;font-size:16px;line-height:1.95}.phone-stage{margin-top:29px}.workspace{grid-template-columns:1fr;gap:27px}.section{padding-block:63px}.space-copy>p{max-width:none}.safe-copy{flex-wrap:wrap;padding:26px}.safe-copy .button{margin-inline-start:0}.safe-copy p{font-size:14px}.lock-mark{border-radius:13px;width:47px;height:47px}.lock-mark svg{width:26px;height:26px}.safe-copy h2{font-size:22px}.download-block{padding:38px 28px}.install-actions .button{min-height:47px;padding-inline:13px;font-size:14px}.scan img{width:123px;height:123px}.scan b{font-size:15px}.scan span{font-size:12px}.scan{flex-shrink:0}.download-block h2{font-size:30px}.download-block .install-main p{font-size:14px}.feature{padding:23px}.footer{margin-top:50px;font-size:13px}.guide{min-height:0}.hero-grid>*{min-width:0}.phone{transform:rotate(-2.5deg)}}@media (max-width:600px){.wrap{width:calc(100% - 36px)}.nav{gap:10px;min-height:68px}.nav-links{inset-block-start:67px}.nav .brand b{font-size:19px}.nav .brand small{letter-spacing:1.8px;font-size:8px}.brand{gap:9px}.nav-actions{gap:7px}.nav .button.small{display:none}.hero-grid{padding-top:34px}.hero h1{letter-spacing:-.75px;font-size:clamp(36px,9.7vw,49px);line-height:1.5}.hero-copy>p{max-width:385px;font-size:15px}.news-link{font-size:13px}.hero-meta{gap:10px;font-size:12px}.hero-buttons{gap:9px}.hero-buttons .button{gap:7px;min-height:48px;padding:10px 16px;font-size:14px}.phone-stage{width:100%;margin:21px auto 0;transform:none}.demo-note{bottom:-39px}.trust-item{gap:8px;font-size:12px}.trust-item svg{width:18px;height:18px}.section{padding-block:51px}.section h2{font-size:27px}.section-head p,.space-copy>p{font-size:15px}.guide{padding:21px}.guide-header h3{font-size:17px}.guide li{padding-inline-start:22px;font-size:14px}.guide-header{gap:8px}.space-picker{grid-template-columns:1fr 1fr;width:100%;margin-top:17px;display:grid}.space-picker button{justify-content:center;gap:6px;padding:11px 6px;font-size:14px}.guide-header small{font-size:11px}.workspace{gap:19px}.feature{padding:22px}.feature h3{margin-top:16px;font-size:19px}.feature p,.step p,.faq-list details p{font-size:14px}.feature-tags{margin-top:15px}.feature-tags span{font-size:11px}.appearance-panel{padding:20px}.swatches{gap:12px}.swatches button{width:34px;height:34px}.preview-card strong{font-size:27px}.faq-list summary{font-size:15px}.faq-list summary:after{font-size:22px}.download-block{text-align:center;background-size:cover;padding:32px 18px;display:block}.scan{display:none}.download-block .install-main>img{margin-inline:auto}.install-actions{justify-content:center;gap:9px}.install-actions .button{gap:7px;padding-inline:15px;font-size:14px}.install-actions svg{width:18px}.install-main #copy-note input{width:100%;min-width:0}.footer{padding-bottom:105px}.footer-links{gap:18px}.bottom-download{background:var(--header);border-top:1px solid var(--line);padding:10px 18px max(10px, env(safe-area-inset-bottom));-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);z-index:15;visibility:hidden;justify-content:space-between;align-items:center;gap:10px;transition:transform .25s;display:flex;position:fixed;inset:auto 0 0;transform:translateY(110%)}.bottom-download.visible{visibility:visible;transform:none}.bottom-download b{font-size:15px;display:block}.bottom-download small{color:var(--muted);font-size:11px;display:block}.bottom-download .button{min-height:43px;padding:9px 20px;font-size:14px}}@media (max-width:370px){.hero-buttons,.install-actions{gap:6px;width:100%}.hero-buttons .button,.install-actions .button{gap:5px;padding-inline:10px;font-size:13px}.phone-stage{transform-origin:top;margin-bottom:-60px;transform:scale(.907)}.phone{transform:none}.trust-item{font-size:11px}.space-picker button{font-size:12px}.preview-card{padding:16px}.swatches{gap:9px}.swatches button{width:32px;height:32px}.guide{padding:16px}.guide-header svg{width:20px}.guide-header h3{font-size:16px}.footer .brand img{display:none}.footer-links{gap:10px}.footer .brand b{font-size:15px}.footer{gap:14px}}@media (prefers-reduced-motion:reduce){.phone,.phone:hover{transform:none}}#demo-home .mini-row{padding:4px 0}#demo-home .mini-actions{margin:10px 0}#demo-home .balance-card{padding-block:10px 6px}#demo-invoice .invoice-person{margin-bottom:8px;padding:9px 12px}#demo-invoice .demo-item{padding:9px 12px}#demo-invoice .qty-row{margin-top:8px}#demo-invoice .demo-total{margin:8px 0;padding-top:7px}#demo-invoice .demo-message{margin-top:6px}@media (hover:none){.phone{transform:none}}@media (prefers-reduced-motion:reduce){.phone,.phone:hover{transform:none}}</style> <noscript> <style>#try-demo,.space-picker,#site-theme,#copy-install,.mode-picker,.swatches,.mobile-menu,.palette-label,.appearance-note,.demo-note,.phone-tabs,.mini-actions{display:none}#local-guide{margin-top:2rem}</style> </noscript></head><body><svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13a8.7 8.7 0 0 1-9.5-9.5A9 9 0 1 0 20.5 13Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v19l-3-2-4 2-4-2-3 2V3zm4 5h6m-6 5h6m-6 4h3"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-3a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v3M17 3a4 4 0 0 1 0 8m5 10v-3a6 6 0 0 0-4-5"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5V7zm0 0 9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7V3H5a3 3 0 0 0 0 6h17v12H5a3 3 0 0 1-3-3V6m20 7h-6v4h6m-4-2h.1"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M3 5h18v17H3V5zm4-3v6m10-6v6M3 10h18M7 14h1m4 0h1m4 0h1M7 18h1m4 0h1"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 3 6-8m-6 0h6v6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3Z"/></symbol><symbol id="i-android" viewBox="0 0 24 24"><path d="m7 3 2 3m8-3-2 3M5 12h14M5 11a7 7 0 0 1 14 0v7H5v-7zm-3 1v5m20-5v5M8 18v4m8-4v4M9 9h.1m5.9 0h.1"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-8 9 8v12h-7v-8h-4v8H3V10Z"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 16V9a7 7 0 0 1 14 0v7l2 3H3l2-3Zm5 6h4"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18h12a4 4 0 1 0 .3-8 7 7 0 0 0-13.5-.2A4.2 4.2 0 0 0 6 18Z"/></symbol><symbol id="i-org" viewBox="0 0 24 24"><path d="M3 21h18M5 21V4a1 1 0 0 1 1-1h9v18m0-13h4l1 1v12M8 7h3m-3 4h3m-3 4h3M9 21v-3"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1.1l3-3A5 5 0 0 0 13 3l-1.6 1.6M14 11a5 5 0 0 0-7-.1l-3 3A5 5 0 0 0 11 21l1.6-1.6"/></symbol></defs></svg><a href="#main" class="skip">رفتن به محتوای اصلی</a><header class="site-header"><nav class="wrap nav" aria-label="منوی اصلی"><a class="brand" href="#" aria-label="آوان همراه، ابتدای صفحه"><img src="avvan-logo.webp" alt="" width="44" height="44"/><span><b>آوان همراه</b><small lang="en" dir="ltr">AVVAN MOBILE</small></span></a><div class="nav-links" id="navigation"><a href="#workspaces">فضاهای کاری</a><a href="#features">امکانات</a><a href="#appearance">ظاهر برنامه</a><a href="#start">راهنمای نصب</a><a href="#faq">پرسش‌ها</a></div><div class="nav-actions"><button class="icon-button" id="site-theme" aria-label="انتخاب تم روشن" title="تغییر تم سایت"><svg class="theme-moon"><use href="#i-sun"/></svg><svg class="theme-sun"><use href="#i-moon"/></svg></button><a href="#download" class="button small">دریافت آوان <svg><use href="#i-download"/></svg></a><button class="icon-button mobile-menu" id="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="باز کردن منو"><svg><use href="#i-menu"/></svg></button></div></nav></header><main id="main"><section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid"><div class="hero-copy reveal"><a class="news-link" href="#workspaces"><span class="status-dot"></span><b>تازه در <bdi dir="ltr">۲.۱</bdi></b> دسترسی به ابر سازمان <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><h1 id="hero-title">دفتر کسب‌وکارتان،<br/><span class="silver">همیشه همراهتان</span></h1><p> با آوان همراه فاکتور صادر کنید، ماندهٔ حساب مشتری را ببینید و سررسید چک‌ها را پیگیری کنید. برای کارهای تیمی، از همان گوشی به اطلاعات سازمان دسترسی دارید. </p><div class="hero-buttons"><a class="button primary apk-link" href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.1.0/avvan-business-2.1.0.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>دانلود برای اندروید</a><a class="button secondary" href="#preview" id="try-demo">امتحان فاکتور <svg aria-hidden="true"><use href="#i-receipt"/></svg></a></div><div class="hero-meta"><span>نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi></span><i></i><span class="apk-size">۴۶٫۳ مگابایت</span><i></i><span>اندروید ۷ به بالا</span></div></div><div class="phone-stage" id="preview" role="region" aria-label="پیش‌نمایش تعاملی با داده‌های نمونه"><div class="phone" id="demo-phone" data-mode="dark"><div class="phone-screen"><div class="status"><b>9:41</b><span aria-hidden="true"><svg viewBox="0 0 58 14" style="width: 49px; height: 14px; stroke-width: 1.4"><path d="M2 12v-1m3 1V8m3 4V5m3 7V2m5 3q7-6 14 0m-12 3q5-5 10 0m-8 2q3-2 6 0m-3 2h.1M55 6v2"/><rect x="35" y="3" width="17" height="9" rx="2"/><path d="M38 6h11v3H38z" fill="currentColor"/></svg></span></div><div class="phone-head"><div><small id="demo-space">دفتر روی گوشی</small><b id="demo-title">گزارش امروز</b></div><img src="avvan-logo.webp" alt="نشان آوان" width="33" height="33"/></div><div class="demo-view active" id="demo-home" role="tabpanel" aria-labelledby="tab-home"><div class="balance-card"><p>دریافتی امروز</p><strong>۸٬۴۵۰٬۰۰۰ <small>تومان</small></strong><div class="up"><svg style="width: 12px; height: 12px"><use href="#i-chart"/></svg>جریان نقدی هفت روز گذشته </div><svg viewBox="0 0 240 40" class="mini-chart" aria-hidden="true"><defs><linearGradient id="fill-graph" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#b8dbff" stop-opacity=".47"/><stop offset="1" stop-color="#accfff" stop-opacity=".02"/></linearGradient></defs><path fill="url(#fill-graph)" stroke="none" d="M0 32C31 33 24 8 54 20S85 35 104 20 124 22 144 13 160 4 186 14 222 2 240 2V40H0Z"/><path d="M0 32C31 33 24 8 54 20S85 35 104 20 124 22 144 13 160 4 186 14 222 2 240 2"/><path d="M0 39h240" stroke-opacity=".2"/></svg></div><div class="mini-actions"><button data-open-demo="invoice"><i><svg><use href="#i-receipt"/></svg></i>فاکتور تازه</button><button data-open-demo="calendar"><i><svg><use href="#i-calendar"/></svg></i>سررسیدها</button><button data-open-demo="office"><i><svg><use href="#i-cloud"/></svg></i>ابر سازمان </button></div><div class="mini-title">آخرین فعالیت‌ها <span>امروز</span></div><div class="mini-row"><span class="avatar">ر</span><div class="description">فروشگاه رضایی<small>فاکتور فروش · تسویه‌شده</small></div><strong class="green">۲٬۴۰۰٬۰۰۰</strong></div><div class="mini-row"><span class="avatar">ک</span><div class="description">کالای تازه<small>ثبت خرید و افزایش موجودی</small></div><strong>۱۲ قلم</strong></div><div class="mini-row"><span class="avatar"><svg style="width: 15px"><use href="#i-bell"/></svg></span><div class="description">پیگیری مشتری<small>یادآوری تماس</small></div><strong>امروز</strong></div></div><div class="demo-view" id="demo-invoice" role="tabpanel" aria-labelledby="tab-invoice" hidden><div class="demo-notice">پیش‌نمایش · اطلاعات و مبالغ نمونه‌اند</div><div class="invoice-person"><b>فروشگاه رضایی</b><small>مشتری انتخاب‌شده</small></div><div class="demo-item"><h4>قهوه عربیکا</h4><p>هر بسته · ۸۵۰٬۰۰۰ تومان</p><div class="qty-row"><span>تعداد</span><div class="qty-buttons"><button id="qty-less" aria-label="کاهش تعداد کالا">−</button><b id="qty-value" aria-live="polite">۱</b><button id="qty-more" aria-label="افزایش تعداد کالا">+</button></div></div></div><div class="mini-row"><div class="description">تخفیف</div><strong>۰ تومان</strong></div><div class="demo-total"><span>جمع فاکتور · تومان</span><strong id="invoice-total" aria-live="polite">۸۵۰٬۰۰۰</strong></div><button class="demo-confirm" id="review-invoice"> مرور فاکتور <span aria-hidden="true">←</span></button><p class="demo-message" id="invoice-message" aria-live="polite"> تعداد را تغییر دهید و جمع فاکتور را ببینید. </p></div><div class="demo-view" id="demo-calendar" role="tabpanel" aria-labelledby="tab-calendar" hidden><div class="demo-notice">پیش‌نمایش · تقویم شمسی به وقت ایران</div><div class="demo-calendar-title"><b id="calendar-month">تقویم شمسی</b><svg><use href="#i-calendar"/></svg></div><div class="calendar-grid" id="calendar-grid" aria-label="روزهای ماه شمسی"></div><div class="calendar-event"><b id="selected-date">امروز</b><small>مشتری، چک و پیگیری‌ها؛ در یک نگاه</small></div></div><div class="demo-view" id="demo-office" role="tabpanel" aria-labelledby="tab-office" hidden><div class="demo-notice">نمونهٔ سازمان · داده‌ها نمایشی‌اند</div><div class="org-box"><div><b>ظرفیت طرح</b><strong>۶۲٪</strong></div><progress value="62" max="100" aria-label="درصد مصرف طرح"></progress><small>۳۸۰ مورد از ۱٬۰۰۰ مورد باقی مانده</small></div><div class="mini-title">دسترسی سریع <span>نمونه</span></div><div class="mini-row"><span class="avatar"><svg aria-hidden="true"><use href="#i-people"/></svg></span><div class="description">مشتری‌ها<small>ثبت و پیگیری تماس</small></div><strong>۲۴۰</strong></div><div class="mini-row"><span class="avatar"><svg aria-hidden="true"><use href="#i-box"/></svg></span><div class="description">انبار<small>مشاهدهٔ فهرست کالاها</small></div><strong>۳۸۰</strong></div><div class="sync-tip"><svg aria-hidden="true"><use href="#i-cloud"/></svg>۲ تغییر در انتظار همگام‌سازی </div></div><div class="phone-tabs" role="tablist" aria-label="بخش‌های پیش‌نمایش"><button id="tab-home" role="tab" aria-controls="demo-home" aria-selected="true" data-demo="home"><svg><use href="#i-home"/></svg>امروز</button><button id="tab-invoice" role="tab" aria-controls="demo-invoice" aria-selected="false" data-demo="invoice" tabindex="-1"><svg><use href="#i-receipt"/></svg>فاکتور</button><button id="tab-calendar" role="tab" aria-controls="demo-calendar" aria-selected="false" data-demo="calendar" tabindex="-1"><svg><use href="#i-calendar"/></svg>تقویم</button><button id="tab-office" role="tab" aria-controls="demo-office" aria-selected="false" data-demo="office" tabindex="-1"><svg aria-hidden="true"><use href="#i-cloud"/></svg>سازمان </button></div></div></div><p class="demo-note">پیش‌نمایش تعاملی با اطلاعات نمونه</p></div></div></section><div class="wrap trust-strip"><div class="trust-item"><svg aria-hidden="true"><use href="#i-calendar"/></svg>تقویم شمسی </div><div class="trust-item"><svg aria-hidden="true"><use href="#i-phone"/></svg>شروع بدون حساب </div><div class="trust-item"><svg aria-hidden="true"><use href="#i-cloud"/></svg>دسترسی به سازمان </div><div class="trust-item"><svg aria-hidden="true"><use href="#i-shield"/></svg>پشتیبان رمزگذاری‌شده </div></div><section class="wrap section workspace" id="workspaces" aria-labelledby="space-title"><div class="space-copy"><span class="eyebrow">فضاهای کاری آوان</span><h2 id="space-title">دفتر شخصی یا ابر سازمان؟</h2><p> از بالای صفحه بین دو فضا جابه‌جا شوید. اطلاعات دفتر روی گوشی جدا می‌ماند و با ورود به حساب به سازمان منتقل نمی‌شود. </p><div class="space-picker" role="group" aria-label="راهنمای فضای کاری"><button aria-pressed="true" data-space="team" aria-controls="team-guide"><svg aria-hidden="true"><use href="#i-cloud"/></svg>ابر سازمان</button><button aria-pressed="false" data-space="local" aria-controls="local-guide"><svg aria-hidden="true"><use href="#i-phone"/></svg>دفتر روی گوشی </button></div></div><div class="guide"><article id="team-guide"><div class="guide-header"><svg aria-hidden="true"><use href="#i-org"/></svg><h3>با حساب آوان</h3><small>نیازمند اینترنت</small></div><ol><li><b>سازمانتان را انتخاب کنید.</b> با «شخصی‌سازی» بخش‌های پرکاربرد را بالای فهرست بیاورید.</li><li><b>مشتری را پیدا کنید.</b> در بخش‌های مجاز جست‌وجو کنید و با دسترسی لازم، مشتری، وظیفه یا نتیجهٔ تماس را ثبت کنید. </li><li><b>نام طرح را لمس کنید.</b> ظرفیت باقی‌ماندهٔ بخش‌ها و تغییرات در انتظار همگام‌سازی را ببینید.</li></ol></article><article id="local-guide"><div class="guide-header"><svg aria-hidden="true"><use href="#i-phone"/></svg><h3>بدون ساخت حساب</h3><small>امکان کار آفلاین</small></div><ol><li><b>«شروع بدون حساب» را بزنید.</b> دفتر روی همین گوشی آمادهٔ استفاده است.</li><li><b>اولین فروش را ثبت کنید.</b> مشتری و کالا را انتخاب کنید، تخفیف را وارد کنید و مبلغ نهایی را ببینید. </li><li><b>از دفتر پشتیبان بگیرید.</b> در «میز کار» به «پشتیبان و بازیابی» بروید و فایل را با رمز نگه دارید. </li></ol></article></div></section><section class="wrap section" id="features" aria-labelledby="features-title"><div class="section-head"><div><span class="eyebrow">امکانات دفتر روی گوشی</span><h2 id="features-title">از ثبت فروش تا تسویه</h2></div><p>فهرست کالاها، حساب مشتری و سررسید پرداخت را کنار فاکتورهای روزانه نگه دارید.</p></div><div class="features"><article class="feature"><i><svg><use href="#i-receipt"/></svg></i><h3>فاکتور، بدون پیچیدگی</h3><p>مشتری را انتخاب کنید، کالاها را اضافه کنید و پیش از ثبت، همه‌چیز را مرور کنید.</p><div class="feature-tags"><span>فروش و خرید</span><span>پیش‌فاکتور</span><span>دریافت جزئی</span></div></article><article class="feature"><i><svg><use href="#i-people"/></svg></i><h3>حساب مشتری، در دسترس</h3><p>اطلاعات تماس، خریدها و مانده حساب هر طرف حساب را یک‌جا نگه دارید.</p><div class="feature-tags"><span>مشتری و تأمین‌کننده</span><span>سقف اعتبار</span></div></article><article class="feature"><i><svg><use href="#i-box"/></svg></i><h3>کالاها، زیر نظر شما</h3><p>از قیمت و موجودی تا گردش ورود و خروج؛ بدانید چه دارید و چه باید بخرید.</p><div class="feature-tags"><span>گردش موجودی</span><span>لیست خرید</span></div></article><article class="feature"><i><svg><use href="#i-wallet"/></svg></i><h3>دخل‌وخرج، روشن‌تر</h3><p>دریافت، پرداخت، طلب و بدهی را ثبت کنید و تسویه‌ها را به‌موقع پیگیری کنید.</p><div class="feature-tags"><span>چک</span><span>اقساط</span><span>هزینه‌های تکراری</span></div></article><article class="feature"><i><svg><use href="#i-calendar"/></svg></i><h3>سررسید، به وقت شما</h3><p>با تقویم شمسی، انتخاب روز و پیگیری کارها، برنامه روزتان را مرتب نگه دارید.</p><div class="feature-tags"><span>تقویم شمسی</span><span>یادآوری</span><span>پیگیری</span></div></article><article class="feature"><i><svg><use href="#i-chart"/></svg></i><h3>تصمیم، با دید بهتر</h3><p>جریان نقدی را ببینید، برای هزینه‌ها بودجه بگذارید و هدف فروش تعیین کنید.</p><div class="feature-tags"><span>گزارش نقدی</span><span>بودجه</span><span>خروجی جدولی</span></div></article></div></section><section class="workflow" id="start" aria-labelledby="start-title"><div class="wrap section workflow-grid"><div class="workflow-copy"><span class="eyebrow">راهنمای نصب</span><h2 id="start-title">چطور شروع کنم؟</h2><p> اگر آوان را از قبل دارید، اول از دفترتان پشتیبان بگیرید. فایل نصب جدید را روی نسخهٔ رسمی قبلی نصب کنید و برنامه را حذف نکنید. </p><a class="workflow-link" href="#backup">راهنمای پشتیبان‌گیری <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="steps"><article class="step"><span class="count">۱</span><div><h3>آوان را روی گوشی نصب کنید</h3><p><a class="apk-link" href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.1.0/avvan-business-2.1.0.apk">فایل نصب اندروید</a> را بگیرید، باز کنید و نصب را تأیید کنید. </p></div></article><article class="step"><span class="count">۲</span><div><h3>فضای کار را انتخاب کنید</h3><p>«شروع بدون حساب» را بزنید یا با حساب آوان وارد شوید و سازمانتان را انتخاب کنید.</p></div></article><article class="step"><span class="count">۳</span><div><h3>کار روزانه را شروع کنید</h3><p> در دفتر روی گوشی مشتری و کالا را اضافه کنید و اولین فاکتور را بسازید. در ابر سازمان، بخش‌های پرکاربرد را به دسترسی سریع بیاورید. </p></div></article></div></div></section><section class="wrap section appearance" id="appearance" aria-labelledby="appearance-title"><div class="appearance-panel"><div class="preview-card" id="theme-preview"><small>هدف فروش این ماه</small><strong>۶۵٬۰۰۰٬۰۰۰ <span>تومان</span></strong><div class="preview-bar"><b></b><span>۶۵٪ از هدف</span></div><span class="sample">کارت نمایشی با اعداد نمونه</span></div><div class="appearance-note"><svg><use href="#i-spark"/></svg>رنگ دلخواهتان را امتحان کنید </div></div><div class="appearance-copy"><span class="eyebrow">ظاهر برنامه</span><h2 id="appearance-title">آوان به رنگ دلخواه شما</h2><p>یکی از شش رنگ و حالت روشن یا تاریک را انتخاب کنید. نتیجه را روی کارت نمونه و پیش‌نمایش گوشی ببینید.</p><div class="mode-picker" role="group" aria-label="تم پیش‌نمایش"><button data-mode="dark" aria-pressed="true"><svg><use href="#i-moon"/></svg>تاریک</button><button data-mode="light" aria-pressed="false"><svg><use href="#i-sun"/></svg>روشن </button></div><div class="swatches" role="group" aria-label="رنگ پیش‌نمایش"><button style="--swatch: #b5ccf6" data-palette="silver" aria-label="سیلور آوان" aria-pressed="true"></button><button style="--swatch: #72d5e8" data-palette="ocean" aria-label="اقیانوس" aria-pressed="false"></button><button style="--swatch: #cab1ff" data-palette="violet" aria-label="بنفش" aria-pressed="false"></button><button style="--swatch: #84dcb5" data-palette="emerald" aria-label="زمرد" aria-pressed="false"></button><button style="--swatch: #f0c784" data-palette="amber" aria-label="کهربا" aria-pressed="false"></button><button style="--swatch: #f0b0c9" data-palette="rose" aria-label="رز" aria-pressed="false"></button></div><p class="palette-label" id="palette-name" aria-live="polite">رنگ انتخاب‌شده: سیلور آوان</p></div></section><section class="wrap safe-copy" id="backup" aria-labelledby="backup-title"><div class="lock-mark"><svg aria-hidden="true"><use href="#i-shield"/></svg></div><div><h2 id="backup-title">پشتیبان دفتر، با رمز خودتان</h2><p> از «میز کار» به «پشتیبان و بازیابی» بروید. برای فایل جدید رمزی با حداقل ۱۲ نویسه انتخاب کنید و آن را جدا از فایل نگه دارید. بدون این رمز، فایل جدید قابل بازیابی نیست. </p></div><a class="button" id="restore-link" href="#restore">بازیابی فایل قدیمی <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></section><section class="wrap section faq" id="faq" aria-labelledby="faq-title"><div class="faq-intro"><span class="eyebrow">راهنمای استفاده</span><h2 id="faq-title">پرسش‌های رایج</h2><p>نصب برنامه، دسترسی به اطلاعات سازمان و نگهداری از دفتر روی گوشی</p></div><div class="faq-list"><details><summary>آوان روی چه دستگاه‌هایی نصب می‌شود؟</summary><p> برای نصب به گوشی یا تبلت اندرویدی با اندروید ۷ یا بالاتر نیاز دارید. فایل با پسوند APK را روی همان دستگاه باز کنید. </p></details><details><summary>آیا شروع بدون حساب به اینترنت نیاز دارد؟</summary><p> پس از نصب، «شروع بدون حساب» را انتخاب کنید تا کارهای دفتر روی گوشی را به‌صورت آفلاین انجام دهید. برای ورود به حساب و دسترسی به اطلاعات سازمان به اینترنت نیاز دارید. </p></details><details><summary>کدام اطلاعات با دسکتاپ همگام می‌شوند؟</summary><p> تغییرات تأییدشده در ابر سازمان بعد از همگام‌سازی در دسکتاپ دیده می‌شوند. موارد قابل مشاهده و ویرایش به مجوز شما و بخش‌های فعال سازمان بستگی دارد. اطلاعات دفتر روی گوشی مستقل می‌ماند. </p></details><details id="restore"><summary>پشتیبان قبلی من رمز ندارد. چطور آن را برگردانم؟</summary><p> در همان دفتر ابتدا از اطلاعات فعلی پشتیبان بگیرید. در «میز کار»، «پشتیبان و بازیابی» را باز و فایل قدیمی را انتخاب کنید. کادر رمز را خالی بگذارید و پیش از تأیید جایگزینی، تعداد موارد را بررسی کنید. </p></details><details><summary>برای ارتقا باید برنامه را حذف کنم؟</summary><p> خیر. ابتدا از دفتر پشتیبان بگیرید و نسخهٔ جدید را روی نسخهٔ رسمی قبلی نصب کنید. حذف برنامه ممکن است باعث از دست رفتن دفتر روی گوشی شود. </p></details><details><summary>یادآوری‌ها همیشه سرِ ساعت نمایش داده می‌شوند؟</summary><p> مجوز اعلان باید فعال باشد. تنظیمات باتری و اجرای پس‌زمینه Android می‌تواند روی زمان نمایش اثر بگذارد. یادآوری‌ها هشدار دقیق ساعتی نیستند. </p></details><details><summary>فاکتورها به سامانه مؤدیان ارسال می‌شوند؟</summary><p> این نسخه برای مدیریت و ثبت داخلی کسب‌وکار است و اتصال سامانه مؤدیان یا حسابداری دوبل ندارد. گزارش جریان نقدی نیز با سود حسابداری متفاوت است. </p></details></div></section><section class="wrap download-block" id="download" aria-labelledby="download-title"><div class="install-main"><img src="avvan-logo.webp" alt="" width="64" height="64" loading="lazy"/><h2 id="download-title">دانلود آوان همراه</h2><p> نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi> · <span class="apk-size">۴۶٫۳ مگابایت</span> · اندروید ۷ به بالا </p><div class="install-actions"><a class="button primary apk-link" href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.1.0/avvan-business-2.1.0.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>دریافت فایل نصب</a><button id="copy-install" class="button" type="button"><svg aria-hidden="true"><use href="#i-link"/></svg>کپی لینک نصب </button></div><p id="copy-note" role="status"></p><a href="https://github.com/avvanpardaz/avvan-mobile/releases/latest" class="download-secondary">تغییرات آخرین نسخه <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="scan"><img src="avvan-install.png" width="164" height="164" alt="کد QR صفحهٔ نصب آوان همراه" loading="lazy"/><b>دریافت روی گوشی</b><span>با دوربین گوشی اسکن کنید</span></div></section></main><footer class="wrap footer"><a class="brand" href="#"><img src="avvan-logo.webp" alt="" width="35" height="35" loading="lazy"/><b>آوان پرداز</b></a><p>© <span id="copyright-year">۱۴۰۵</span> آوان پرداز · تمامی حقوق محفوظ است.</p><div class="footer-links"><a href="#features">امکانات</a><a href="#start">راهنمای نصب</a><a href="#faq">پرسش‌ها</a></div></footer><div class="bottom-download" id="bottom-download"><div><b>آوان همراه</b><small>نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi> · اندروید</small></div><a class="button primary apk-link" href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.1.0/avvan-business-2.1.0.apk">دریافت برنامه <svg><use href="#i-download"/></svg></a></div> <script>(()=>{"use strict";const e=e=>document.querySelector(e),t=e=>[...document.querySelectorAll(e)],a=new Intl.NumberFormat("fa-IR");function n(t){document.documentElement.dataset.theme=t,e("#site-theme").setAttribute("aria-label","dark"===t?"انتخاب تم روشن":"انتخاب تم تاریک"),e('meta[name="theme-color"]').content="dark"===t?"#080f1c":"#f5f7fc"}n("light"===(()=>{try{return localStorage.getItem("avvan-site-theme")}catch{return null}})()?"light":"dark"),e("#site-theme").addEventListener("click",()=>{const e="dark"===document.documentElement.dataset.theme?"light":"dark";n(e),((e,t)=>{try{localStorage.setItem("avvan-site-theme",t)}catch{}})(0,e)});const r=e("#navigation"),o=e("#menu-toggle");function s(){r.classList.remove("open"),o.setAttribute("aria-expanded","false"),o.setAttribute("aria-label","باز کردن منو")}o.addEventListener("click",()=>{const e=r.classList.toggle("open");o.setAttribute("aria-expanded",String(e)),o.setAttribute("aria-label",e?"بستن منو":"باز کردن منو")}),t("#navigation a").forEach(e=>e.addEventListener("click",s)),document.addEventListener("keydown",e=>{"Escape"===e.key&&s()});const i={home:"گزارش امروز",invoice:"فاکتور تازه",calendar:"تقویم و سررسیدها",office:"گروه بازرگانی آفتاب"};function c(a){Object.prototype.hasOwnProperty.call(i,a)&&(t(".demo-view").forEach(e=>{const t=e.id==="demo-"+a;e.classList.toggle("active",t),e.hidden=!t}),t("[data-demo]").forEach(e=>{const t=e.dataset.demo===a;e.setAttribute("aria-selected",String(t)),e.tabIndex=t?0:-1}),e("#demo-title").textContent=i[a],e("#demo-space").textContent="office"===a?"ابر سازمان":"دفتر روی گوشی",e("#demo-"+a).scrollTop=0)}t("[data-demo]").forEach(e=>e.addEventListener("click",()=>c(e.dataset.demo))),t("[data-open-demo]").forEach(e=>e.addEventListener("click",()=>c(e.dataset.openDemo))),e(".phone-tabs").addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;const a=t("[data-demo]"),n=a.findIndex(e=>"true"===e.getAttribute("aria-selected")),r="Home"===e.key?0:"End"===e.key?a.length-1:(n+("ArrowLeft"===e.key?1:-1)+a.length)%a.length;e.preventDefault(),c(a[r].dataset.demo),a[r].focus()});let d=1;function l(){e("#qty-value").textContent=a.format(d),e("#invoice-total").textContent=a.format(85e4*d),e("#qty-less").disabled=1===d,e("#qty-more").disabled=99===d,e("#invoice-message").textContent="تعداد را تغییر دهید و جمع فاکتور را ببینید."}e("#qty-more").addEventListener("click",()=>{d<99&&(d++,l())}),e("#qty-less").addEventListener("click",()=>{d>1&&(d--,l())}),e("#review-invoice").addEventListener("click",()=>{e("#invoice-message").textContent="جمع "+a.format(d)+" بسته: "+a.format(85e4*d)+" تومان. این یک پیش‌نمایش است؛ برای ثبت فاکتور، آوان را نصب کنید."}),l();const m={silver:["سیلور آوان","#b5ccf6","#345b98"],ocean:["اقیانوس","#72d5e8","#096c82"],violet:["بنفش","#cab1ff","#7444b0"],emerald:["زمرد","#84dcb5","#19744f"],amber:["کهربا","#f0c784","#925e12"],rose:["رز","#f0b0c9","#a23f64"]};let f="dark",u="silver";function p(){const a=m[u]["dark"===f?1:2];[e("#demo-phone"),e("#theme-preview")].forEach(e=>{e.style.setProperty("--p-accent",a),e.style.setProperty("--p-bg","dark"===f?"#0c1525":"#f4f7fc"),e.style.setProperty("--p-panel","dark"===f?"#15233a":"#fff"),e.style.setProperty("--p-text","dark"===f?"#eef4ff":"#172842"),e.style.setProperty("--p-muted","dark"===f?"#9fb1ca":"#526680"),e.style.setProperty("--p-line","dark"===f?"#293b55":"#d5dfed"),e.style.setProperty("--p-on","dark"===f?"#11233e":"#fff")}),e("#demo-phone").dataset.mode=f,t(".mode-picker [data-mode]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.mode===f))),t("[data-palette]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.palette===u))),e("#palette-name").textContent="رنگ انتخاب‌شده: "+m[u][0]}t("[data-palette]").forEach(e=>e.addEventListener("click",()=>{u=e.dataset.palette,p()})),t(".mode-picker [data-mode]").forEach(e=>e.addEventListener("click",()=>{f=e.dataset.mode,p()})),p();try{const t=new Intl.DateTimeFormat("en-US-u-ca-persian",{timeZone:"Asia/Tehran",year:"numeric",month:"numeric",day:"numeric"}),n=new Date,r=Object.fromEntries(t.formatToParts(n).map(e=>[e.type,e.value])),o=Number(r.day),s=Number(r.year),i=Object.fromEntries(new Intl.DateTimeFormat("en-US-u-ca-gregory",{timeZone:"Asia/Tehran",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(n).map(e=>[e.type,e.value])),c=new Date(Date.UTC(Number(i.year),Number(i.month)-1,Number(i.day),12)),d=Number(t.formatToParts(c).find(e=>"day"===e.type).value),l=new Date(c.getTime()-864e5*(d-1)),m=(l.getUTCDay()+1)%7,f=new Intl.DateTimeFormat("fa-IR-u-ca-persian",{timeZone:"Asia/Tehran",month:"long"}).format(n)+" "+new Intl.NumberFormat("fa-IR",{useGrouping:!1}).format(s);e("#calendar-month").textContent=f,e("#copyright-year").textContent=a.format(s).replace(/٬/g,"");const u=e("#calendar-grid");["ش","ی","د","س","چ","پ","ج"].forEach(e=>{const t=document.createElement("span");t.className="weekday",t.textContent=e,u.append(t)});for(let e=0;e<m;e++)u.append(document.createElement("span"));for(let n=0;n<31;n++){const s=new Date(l.getTime()+864e5*n);if(Object.fromEntries(t.formatToParts(s).map(e=>[e.type,e.value])).month!==r.month)break;const i=document.createElement("button");i.textContent=a.format(n+1),i.setAttribute("aria-label",a.format(n+1)+" "+f),i.setAttribute("aria-pressed",String(n+1===o)),n+1===o&&(i.className="chosen today"),i.addEventListener("click",()=>{u.querySelectorAll("button").forEach(e=>{e.classList.remove("chosen"),e.setAttribute("aria-pressed","false")}),i.classList.add("chosen"),i.setAttribute("aria-pressed","true"),e("#selected-date").textContent=a.format(n+1)+" "+f}),u.append(i)}e("#selected-date").textContent=a.format(o)+" "+f}catch{e("#calendar-month").textContent="تقویم شمسی در برنامه",e("#selected-date").textContent="سررسیدها در یک نگاه"}const h=t("[data-space]");function b(e){for(const t of h){const a=t===e;t.setAttribute("aria-pressed",String(a)),document.getElementById(t.getAttribute("aria-controls")).hidden=!a}}h.forEach(e=>e.addEventListener("click",()=>b(e))),b(h[0]),e("#try-demo").addEventListener("click",()=>{c("invoice"),e("#tab-invoice").focus({preventScroll:!0})}),e("#restore-link").addEventListener("click",()=>{e("#restore").open=!0}),"#restore"===location.hash&&(e("#restore").open=!0);const v="https://avvanpardaz.github.io/avvan-mobile/#download";e("#copy-install").addEventListener("click",async()=>{const t=e("#copy-note");try{await navigator.clipboard.writeText(v),t.textContent="لینک صفحهٔ نصب کپی شد."}catch{const e=document.createElement("input");e.value=v,e.dir="ltr",e.readOnly=!0,e.setAttribute("aria-label","نشانی صفحهٔ نصب"),t.replaceChildren("برای کپی، نشانی را انتخاب کنید.",e),e.select()}});const y=e("#bottom-download");function g(){const t=e(".hero").getBoundingClientRect().bottom<=0&&e("#download").getBoundingClientRect().top>innerHeight;y.classList.toggle("visible",t),y.inert=!t}if("IntersectionObserver"in window){const t=new IntersectionObserver(g);t.observe(e(".hero")),t.observe(e("#download"))}else addEventListener("scroll",g,{passive:!0});if(g(),"https:"===location.protocol){const e=new AbortController,n=setTimeout(()=>e.abort(),8e3),r="https://github.com/avvanpardaz/avvan-mobile/releases/download/",o=(e,t)=>{const a=e.split(".").map(Number),n=t.split(".").map(Number);for(let e=0;e<3;e++)if(a[e]!==n[e])return a[e]>n[e];return!0};fetch("https://api.github.com/repos/avvanpardaz/avvan-mobile/releases/latest",{headers:{Accept:"application/vnd.github+json"},signal:e.signal,credentials:"omit",referrerPolicy:"no-referrer"}).then(e=>{if(!e.ok)throw Error("unavailable");return e.json()}).then(e=>{if(!1!==e.draft||!1!==e.prerelease||!Array.isArray(e.assets))return;const n=e.tag_name;if(!/^v\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(n))return;const s=n.slice(1);if(!o(s,"2.1.0"))return;const i="avvan-business-"+s+".apk",c=r+n+"/"+i,d=e.assets.find(e=>e.name===i&&"uploaded"===e.state&&e.browser_download_url===c);!d||!Number.isSafeInteger(d.size)||d.size<1||(t(".apk-link").forEach(e=>e.href=c),t(".version").forEach(e=>e.textContent=s.replace(/\d/g,e=>"۰۱۲۳۴۵۶۷۸۹"[e])),t(".apk-size").forEach(e=>e.textContent=a.format(Math.round(d.size/1e5)/10)+" مگابایت"))}).catch(()=>{}).finally(()=>clearTimeout(n))}})();</script> </body></html>
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080f1c" />
+    <meta
+      name="description"
+      content="با آوان همراه در اندروید فاکتور صادر کنید، گزارش‌های آفلاین را ببینید، چک و موجودی را پیگیری کنید و با حساب آوان به اطلاعات سازمان برسید. دفتر شخصی بدون حساب، تقویم شمسی و پشتیبان رمزگذاری‌شده."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:title" content="آوان همراه | مدیریت کسب‌وکار در اندروید" />
+    <meta
+      property="og:description"
+      content="مشتری، فروش و حساب‌ها روی گوشی. با حساب آوان به اطلاعات سازمان دسترسی داشته باشید یا با دفتر شخصی خود شروع کنید."
+    />
+    <meta property="og:url" content="https://avvanpardaz.github.io/avvan-mobile/" />
+    <meta property="og:image" content="https://avvanpardaz.github.io/avvan-mobile/avvan-social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://avvanpardaz.github.io/avvan-mobile/" />
+    <link rel="icon" type="image/webp" href="avvan-logo.webp" />
+    <link rel="preload" href="Kalameh-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="Kalameh-Bold.ttf" as="font" type="font/ttf" crossorigin />
+    <title>آوان همراه | مدیریت کسب‌وکار در اندروید</title>
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="dark light" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="دفتر روی گوشی و ابر سازمان در آوان همراه" />
+    <link rel="preload" href="silver-wave.webp" as="image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "آوان همراه",
+        "url": "https://avvanpardaz.github.io/avvan-mobile/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android 7+",
+        "inLanguage": "fa",
+        "image": "https://avvanpardaz.github.io/avvan-mobile/avvan-logo.webp",
+        "downloadUrl": "https://github.com/avvanpardaz/avvan-mobile/releases/latest",
+        "publisher": { "@type": "Organization", "name": "آوان پرداز" }
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: Kalameh;
+        src: url('Kalameh-Regular.ttf') format('truetype');
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Kalameh;
+        src: url('Kalameh-Bold.ttf') format('truetype');
+        font-weight: 700;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: dark;
+        --bg: #080f1c;
+        --surface: #101b2c;
+        --raised: #16243a;
+        --text: #f0f4fc;
+        --muted: #a8b9ce;
+        --faint: #8194af;
+        --line: #263750;
+        --accent: #b5ccf6;
+        --ink: #10203a;
+        --green: #8bdbc0;
+        --header: #080f1ce8;
+        --shadow: #0007;
+      }
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --bg: #f5f7fc;
+        --surface: #fff;
+        --raised: #eaf0fa;
+        --text: #172842;
+        --muted: #526680;
+        --faint: #60748d;
+        --line: #d1dced;
+        --accent: #345b98;
+        --ink: #fff;
+        --green: #197655;
+        --header: #f5f7fce8;
+        --shadow: #27426a1a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 100px;
+      }
+      body {
+        margin: 0;
+        font-family: Kalameh, Tahoma, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+      button {
+        cursor: pointer;
+      }
+      button:disabled {
+        cursor: default;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible,
+      select:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 5px;
+      }
+      svg {
+        width: 24px;
+        height: 24px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+      }
+      .defs {
+        position: absolute;
+        width: 0;
+        height: 0;
+        overflow: hidden;
+      }
+      .wrap {
+        width: min(1180px, calc(100% - 64px));
+        margin: auto;
+      }
+      .skip {
+        position: fixed;
+        top: -80px;
+        right: 20px;
+        z-index: 100;
+        background: var(--accent);
+        color: var(--ink);
+        padding: 10px 24px;
+        border-radius: 10px;
+      }
+      .skip:focus {
+        top: 12px;
+      }
+      p,
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+      }
+      p {
+        color: var(--muted);
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+      }
+      .eyebrow:before {
+        content: '';
+        width: 22px;
+        height: 2px;
+        background: currentColor;
+      }
+      .button {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: 11px;
+        min-height: 52px;
+        padding: 11px 25px;
+        border-radius: 14px;
+        border: 1px solid var(--line);
+        background: transparent;
+        font-weight: 700;
+        transition:
+          transform 0.2s,
+          background 0.2s;
+      }
+      .button:hover {
+        transform: translateY(-2px);
+        background: var(--raised);
+      }
+      .button.primary {
+        background: var(--accent);
+        color: var(--ink);
+        border-color: transparent;
+        box-shadow: 0 6px 24px #8baff21a;
+      }
+      .button.primary:hover {
+        filter: brightness(1.08);
+      }
+      .button.small {
+        min-height: 42px;
+        padding: 8px 18px;
+        border-radius: 11px;
+        font-size: 14px;
+      }
+      .icon-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: transparent;
+        color: var(--text);
+      }
+      .icon-button:hover {
+        background: var(--raised);
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img {
+        width: 44px;
+        height: 44px;
+        border-radius: 13px;
+      }
+      .brand b {
+        font-size: 23px;
+        line-height: 1;
+      }
+      .brand small {
+        display: block;
+        color: var(--faint);
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        line-height: 1.7;
+        margin-top: 4px;
+      }
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid var(--line);
+        background: var(--header);
+        backdrop-filter: blur(20px);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+        min-height: 86px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 30px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .nav-links a:hover {
+        color: var(--text);
+      }
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .mobile-menu {
+        display: none;
+      }
+      .theme-sun {
+        display: none;
+      }
+      [data-theme='light'] .theme-sun {
+        display: block;
+      }
+      [data-theme='light'] .theme-moon {
+        display: none;
+      }
+      .hero {
+        position: relative;
+        overflow: hidden;
+        border-bottom: 1px solid var(--line);
+      }
+      .hero:before {
+        content: '';
+        position: absolute;
+        width: 900px;
+        height: 900px;
+        top: -240px;
+        left: -190px;
+        background: radial-gradient(circle, #4a7fb830, transparent 66%);
+        pointer-events: none;
+      }
+      .hero:after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(#879ec405 1px, transparent 1px), linear-gradient(90deg, #879ec405 1px, transparent 1px);
+        background-size: 74px 74px;
+        mask-image: linear-gradient(to left, transparent, #000);
+        pointer-events: none;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 1fr;
+        gap: 50px;
+        align-items: center;
+        min-height: 744px;
+        padding-top: 62px;
+        padding-bottom: 64px;
+        position: relative;
+        z-index: 1;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 5px 12px;
+        border-radius: 30px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .status-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 100%;
+        background: var(--green);
+        box-shadow: 0 0 10px #8bdbc033;
+      }
+      .hero h1 {
+        font-size: clamp(48px, 5.7vw, 78px);
+        font-weight: 700;
+        line-height: 1.32;
+        letter-spacing: -2px;
+        margin: 25px 0 23px;
+      }
+      .silver {
+        background: linear-gradient(120deg, #7489af, #e4edff 48%, #99b7e5);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      [data-theme='light'] .silver {
+        background-image: linear-gradient(100deg, #1f3d6d, #517fb7, #244573);
+      }
+      .hero-copy > p {
+        font-size: 18px;
+        max-width: 470px;
+        line-height: 2;
+      }
+      .hero-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 30px 0 19px;
+      }
+      .hero-meta {
+        font-size: 12px;
+        display: flex;
+        gap: 17px;
+        color: var(--faint);
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .hero-meta span {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .hero-meta svg {
+        width: 15px;
+        height: 15px;
+      }
+      .hero-proof {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin-top: 40px;
+        padding-top: 23px;
+        border-top: 1px solid var(--line);
+        max-width: 445px;
+      }
+      .proof-mark {
+        width: 39px;
+        height: 39px;
+        border-radius: 11px;
+        background: var(--raised);
+        display: grid;
+        place-items: center;
+        color: var(--accent);
+      }
+      .hero-proof p {
+        font-size: 12px;
+      }
+      .hero-proof strong {
+        font-size: 14px;
+        display: block;
+      }
+      .phone-stage {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        perspective: 1100px;
+        direction: rtl;
+        isolation: isolate;
+      }
+      .orbit {
+        position: absolute;
+        inset: 60px -30px;
+        border: 1px solid #8eaadb1c;
+        border-radius: 50%;
+        transform: rotate(-24deg);
+        z-index: -1;
+      }
+      .orbit.two {
+        inset: 20px 30px;
+        transform: rotate(28deg);
+      }
+      .phone {
+        --p-bg: #0c1525;
+        --p-panel: #15233a;
+        --p-text: #eef4ff;
+        --p-muted: #9fb1ca;
+        --p-line: #293b55;
+        --p-accent: #b5ccf6;
+        --p-on: #11233e;
+        width: 304px;
+        min-width: 304px;
+        height: 598px;
+        padding: 10px;
+        background: linear-gradient(135deg, #667991, #26354e 26%, #0d1627 56%, #64718a);
+        border-radius: 46px;
+        box-shadow:
+          0 40px 90px var(--shadow),
+          0 0 0 1px #8ea5c04a;
+        transform: rotate(-5deg);
+        position: relative;
+        transition: transform 0.4s;
+        overflow: hidden;
+      }
+      .phone:hover {
+        transform: rotate(-2deg);
+      }
+      .phone[data-mode='light'] {
+        --p-bg: #f4f7fc;
+        --p-panel: #fff;
+        --p-text: #172842;
+        --p-muted: #526680;
+        --p-line: #d5dfed;
+        --p-on: #fff;
+      }
+      .phone-screen {
+        height: 100%;
+        background: var(--p-bg);
+        border-radius: 36px;
+        overflow: hidden;
+        position: relative;
+        color: var(--p-text);
+        display: flex;
+        flex-direction: column;
+      }
+      .status {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 4px 25px 0;
+        font-family: Arial, sans-serif;
+        font-size: 10px;
+        position: relative;
+        flex-shrink: 0;
+        direction: ltr;
+      }
+      .status:after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 9px;
+        width: 75px;
+        height: 17px;
+        background: #060b13;
+        border-radius: 20px;
+      }
+      .status-bars {
+        letter-spacing: 2px;
+      }
+      .phone-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 20px 12px;
+      }
+      .phone-head b {
+        font-size: 18px;
+      }
+      .phone-head small {
+        font-size: 10px;
+        color: var(--p-muted);
+        display: block;
+      }
+      .phone-head img {
+        width: 33px;
+        height: 33px;
+        border-radius: 10px;
+      }
+      .demo-view {
+        display: none;
+        padding: 0 16px;
+        flex: 1;
+        min-height: 0;
+        overflow: auto;
+        scrollbar-width: none;
+      }
+      .demo-view.active {
+        display: block;
+      }
+      .balance-card {
+        background: linear-gradient(135deg, #314e78, #1d365b);
+        border: 1px solid #6d8ab455;
+        border-radius: 21px;
+        padding: 18px 16px;
+        color: #eef4ff;
+      }
+      .balance-card p {
+        font-size: 10px;
+        color: #c5d7ee;
+      }
+      .balance-card strong {
+        font-size: 29px;
+        letter-spacing: -0.7px;
+        display: block;
+        margin: 7px 0;
+      }
+      .balance-card strong small {
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: 0;
+      }
+      .balance-card .up {
+        font-size: 9px;
+        color: #b1edda;
+        display: flex;
+        gap: 5px;
+        align-items: center;
+      }
+      .mini-chart {
+        width: 100%;
+        height: 43px;
+        stroke-width: 2.1;
+        color: #b6d5ff;
+        margin-top: 9px;
+        fill: none;
+      }
+      .mini-actions {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin: 16px 0;
+      }
+      .mini-actions button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        background: none;
+        color: var(--p-text);
+        border: 0;
+        font-size: 10px;
+        padding: 0;
+        min-height: 56px;
+      }
+      .mini-actions i {
+        display: grid;
+        place-items: center;
+        width: 37px;
+        height: 37px;
+        border-radius: 13px;
+        background: var(--p-panel);
+        border: 1px solid var(--p-line);
+        font-style: normal;
+        color: var(--p-accent);
+      }
+      .mini-actions svg {
+        width: 19px;
+        height: 19px;
+      }
+      .mini-title {
+        font-size: 11px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 16px 0 10px;
+      }
+      .mini-title span {
+        font-size: 9px;
+        color: var(--p-muted);
+      }
+      .mini-row {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--p-line);
+        font-size: 10px;
+      }
+      .mini-row:last-child {
+        border: 0;
+      }
+      .mini-row .avatar {
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        background: var(--p-panel);
+        display: grid;
+        place-items: center;
+        color: var(--p-accent);
+        font-size: 11px;
+      }
+      .mini-row .description {
+        flex: 1;
+      }
+      .mini-row small {
+        font-size: 8px;
+        color: var(--p-muted);
+        display: block;
+        margin-top: 1px;
+      }
+      .mini-row strong {
+        font-size: 10px;
+      }
+      .mini-row .green {
+        color: #85c9af;
+      }
+      .phone-tabs {
+        display: flex;
+        justify-content: space-between;
+        background: var(--p-panel);
+        border-top: 1px solid var(--p-line);
+        padding: 10px 10px 13px;
+        flex-shrink: 0;
+      }
+      .phone-tabs button {
+        background: none;
+        border: 0;
+        color: var(--p-muted);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        font-size: 8px;
+        min-width: 58px;
+        min-height: 43px;
+        border-radius: 9px;
+      }
+      .phone-tabs button[aria-selected='true'] {
+        color: var(--p-accent);
+        background: color-mix(in srgb, var(--p-accent) 8%, transparent);
+      }
+      .phone-tabs svg {
+        width: 19px;
+        height: 19px;
+      }
+      .float-card {
+        position: absolute;
+        min-width: 182px;
+        padding: 13px 16px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: 0 15px 40px var(--shadow);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        z-index: 2;
+        font-size: 12px;
+      }
+      .float-card i {
+        background: var(--raised);
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+        color: var(--accent);
+        font-style: normal;
+      }
+      .float-card small {
+        display: block;
+        font-size: 10px;
+        color: var(--faint);
+        margin-top: 3px;
+      }
+      .float-one {
+        top: 86px;
+        left: -9px;
+        transform: rotate(4deg);
+      }
+      .float-two {
+        bottom: 115px;
+        right: -28px;
+        transform: rotate(4deg);
+      }
+      .demo-note {
+        position: absolute;
+        bottom: -31px;
+        color: var(--faint);
+        font-size: 11px;
+        right: 0;
+        left: 0;
+        text-align: center;
+      }
+      .demo-notice {
+        font-size: 9px;
+        background: var(--p-panel);
+        color: var(--p-muted);
+        padding: 5px 9px;
+        border-radius: 9px;
+        margin-bottom: 10px;
+      }
+      .invoice-person {
+        background: var(--p-panel);
+        border: 1px solid var(--p-line);
+        padding: 12px;
+        border-radius: 13px;
+        font-size: 11px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+      .invoice-person small {
+        color: var(--p-muted);
+        font-size: 9px;
+      }
+      .demo-item {
+        background: var(--p-panel);
+        border: 1px solid var(--p-line);
+        border-radius: 13px;
+        padding: 12px;
+      }
+      .demo-item h4 {
+        margin: 0 0 4px;
+        font-size: 12px;
+      }
+      .demo-item p {
+        font-size: 9px;
+        color: var(--p-muted);
+      }
+      .qty-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 15px;
+        font-size: 11px;
+      }
+      .qty-buttons {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        direction: ltr;
+      }
+      .qty-buttons button {
+        width: 29px;
+        height: 29px;
+        border-radius: 9px;
+        background: var(--p-bg);
+        border: 1px solid var(--p-line);
+        color: var(--p-accent);
+        font-family: Arial;
+        font-size: 17px;
+      }
+      .demo-total {
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid var(--p-line);
+        margin: 18px 0 12px;
+        padding-top: 12px;
+        font-size: 11px;
+      }
+      .demo-total strong {
+        color: var(--p-accent);
+        font-size: 16px;
+      }
+      .demo-confirm {
+        width: 100%;
+        background: var(--p-accent);
+        color: var(--p-on);
+        border: 0;
+        border-radius: 11px;
+        padding: 9px;
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .demo-message {
+        font-size: 9px !important;
+        margin-top: 9px;
+        min-height: 36px;
+        color: var(--p-muted) !important;
+      }
+      .demo-calendar-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 13px 0;
+        font-size: 13px;
+      }
+      .demo-calendar-title svg {
+        width: 18px;
+        height: 18px;
+        color: var(--p-accent);
+      }
+      .calendar-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 3px;
+        direction: rtl;
+      }
+      .calendar-grid span,
+      .calendar-grid button {
+        display: grid;
+        place-items: center;
+        min-height: 27px;
+        font-size: 10px;
+      }
+      .calendar-grid button {
+        border: 0;
+        border-radius: 9px;
+        background: transparent;
+        color: var(--p-text);
+      }
+      .calendar-grid .weekday {
+        color: var(--p-muted);
+        font-size: 8px;
+      }
+      .calendar-grid .chosen {
+        background: var(--p-accent);
+        color: var(--p-on);
+      }
+      .calendar-grid .today {
+        box-shadow: inset 0 0 0 1px var(--p-accent);
+      }
+      .calendar-event {
+        margin-top: 16px;
+        padding: 11px;
+        border-radius: 12px;
+        background: var(--p-panel);
+        border-right: 2px solid var(--p-accent);
+        font-size: 10px;
+      }
+      .calendar-event small {
+        display: block;
+        font-size: 9px;
+        color: var(--p-muted);
+        margin-top: 3px;
+      }
+      .trust-strip {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 28px 0;
+        gap: 20px;
+        border-bottom: 1px solid var(--line);
+      }
+      .trust-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .trust-item svg {
+        color: var(--accent);
+        width: 22px;
+        height: 22px;
+      }
+      .section {
+        padding-top: 100px;
+        padding-bottom: 100px;
+        scroll-margin-top: 10px;
+      }
+      .section-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 35px;
+        margin-bottom: 40px;
+      }
+      .section h2 {
+        font-size: clamp(29px, 3.4vw, 43px);
+        line-height: 1.5;
+        letter-spacing: -0.8px;
+        margin: 10px 0;
+      }
+      .section-head > p {
+        max-width: 370px;
+        font-size: 15px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .feature {
+        position: relative;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        padding: 27px;
+        border-radius: 23px;
+        transition:
+          transform 0.25s,
+          border-color 0.25s;
+        overflow: hidden;
+      }
+      .feature:hover {
+        transform: translateY(-5px);
+        border-color: var(--faint);
+      }
+      .feature i {
+        display: grid;
+        place-items: center;
+        width: 47px;
+        height: 47px;
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        background: var(--raised);
+        color: var(--accent);
+        font-style: normal;
+      }
+      .feature .number {
+        position: absolute;
+        left: 26px;
+        top: 28px;
+        font-family: Arial, sans-serif;
+        font-size: 11px;
+        letter-spacing: 2px;
+        color: var(--faint);
+      }
+      .feature h3 {
+        font-size: 20px;
+        margin: 21px 0 8px;
+      }
+      .feature p {
+        font-size: 14px;
+        line-height: 1.95;
+      }
+      .feature-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 23px;
+      }
+      .feature-tags span {
+        font-size: 10px;
+        padding: 3px 10px;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        color: var(--muted);
+      }
+      .workflow {
+        background: var(--surface);
+        border-block: 1px solid var(--line);
+      }
+      .workflow-grid {
+        display: grid;
+        grid-template-columns: 0.95fr 1fr;
+        gap: 90px;
+        align-items: center;
+      }
+      .workflow h2 {
+        max-width: 380px;
+      }
+      .workflow-copy > p {
+        font-size: 16px;
+        max-width: 400px;
+        margin: 18px 0 28px;
+      }
+      .steps {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .step {
+        display: flex;
+        gap: 20px;
+        position: relative;
+        padding-bottom: 30px;
+      }
+      .step:last-child {
+        padding-bottom: 0;
+      }
+      .step:not(:last-child):before {
+        content: '';
+        position: absolute;
+        right: 20px;
+        top: 47px;
+        bottom: 6px;
+        width: 1px;
+        background: var(--line);
+      }
+      .step .count {
+        width: 42px;
+        height: 42px;
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        color: var(--accent);
+        background: var(--raised);
+        font-size: 18px;
+      }
+      .step h3 {
+        font-size: 18px;
+        margin: 1px 0 5px;
+      }
+      .step p {
+        font-size: 14px;
+        max-width: 355px;
+      }
+      .step a {
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        color: var(--accent);
+      }
+      .workflow-link {
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--accent);
+      }
+      .workflow-link svg {
+        width: 18px;
+      }
+      .appearance {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 75px;
+        align-items: center;
+      }
+      .appearance-panel {
+        background: linear-gradient(135deg, var(--raised), var(--surface));
+        border: 1px solid var(--line);
+        padding: 34px;
+        border-radius: 27px;
+      }
+      .preview-card {
+        max-width: 340px;
+        margin: auto;
+        background: var(--p-panel, #15233a);
+        color: var(--p-text, #eef4ff);
+        border: 1px solid var(--p-line, #293b55);
+        border-radius: 20px;
+        padding: 25px;
+        box-shadow: 0 22px 40px #0002;
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      .preview-card small {
+        color: var(--p-muted, #9fb1ca);
+        font-size: 12px;
+      }
+      .preview-card strong {
+        font-size: 30px;
+        display: block;
+        margin: 10px 0;
+      }
+      .preview-card strong span {
+        font-size: 12px;
+        font-weight: 400;
+      }
+      .preview-card .preview-bar {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 20px;
+      }
+      .preview-bar b {
+        height: 5px;
+        flex: 1;
+        border-radius: 5px;
+        background: var(--p-line, #293b55);
+        position: relative;
+      }
+      .preview-bar b:after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 65%;
+        height: 5px;
+        border-radius: 5px;
+        background: var(--p-accent, #b5ccf6);
+      }
+      .preview-bar span {
+        font-size: 10px;
+        color: var(--p-muted, #9fb1ca);
+      }
+      .preview-card .sample {
+        font-size: 9px;
+        margin-top: 16px;
+        display: block;
+        color: var(--p-muted, #9fb1ca);
+      }
+      .mode-picker {
+        display: flex;
+        gap: 6px;
+        padding: 5px;
+        background: var(--raised);
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        width: fit-content;
+        margin-top: 23px;
+      }
+      .mode-picker button {
+        border: 0;
+        color: var(--muted);
+        background: transparent;
+        min-height: 36px;
+        padding: 6px 18px;
+        border-radius: 9px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+      }
+      .mode-picker svg {
+        width: 17px;
+        height: 17px;
+      }
+      .mode-picker button[aria-pressed='true'] {
+        background: var(--surface);
+        color: var(--text);
+        box-shadow: 0 3px 8px var(--shadow);
+      }
+      .swatches {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 25px 0 12px;
+      }
+      .swatches button {
+        border: 3px solid var(--bg);
+        background: var(--swatch);
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        box-shadow: 0 0 0 1px var(--line);
+        transition: transform 0.2s;
+      }
+      .swatches button[aria-pressed='true'] {
+        box-shadow: 0 0 0 2px var(--accent);
+        transform: scale(1.08);
+      }
+      .palette-label {
+        font-size: 12px;
+        color: var(--faint);
+      }
+      .appearance-copy > p {
+        max-width: 430px;
+        font-size: 16px;
+      }
+      .appearance-note {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        font-size: 11px;
+        color: var(--faint);
+        margin-top: 23px;
+      }
+      .appearance-note svg {
+        width: 15px;
+        height: 15px;
+      }
+      .independent {
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        background: var(--surface);
+        padding: 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 55px;
+      }
+      .independent h2 {
+        font-size: 31px;
+      }
+      .independent p {
+        font-size: 14px;
+      }
+      .account-options {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .account-option {
+        padding: 23px 17px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+      }
+      .account-option svg {
+        color: var(--accent);
+        margin-bottom: 11px;
+      }
+      .account-option h3 {
+        font-size: 16px;
+        margin-bottom: 7px;
+      }
+      .account-option p {
+        font-size: 12px;
+      }
+      .small-note {
+        grid-column: 1/-1;
+        color: var(--faint);
+        font-size: 11px;
+        text-align: center;
+      }
+      .faq {
+        display: grid;
+        grid-template-columns: 0.75fr 1.25fr;
+        gap: 100px;
+      }
+      .faq-intro p {
+        font-size: 15px;
+        max-width: 320px;
+      }
+      .faq-list details {
+        border-bottom: 1px solid var(--line);
+      }
+      .faq-list details:first-child {
+        border-top: 1px solid var(--line);
+      }
+      summary {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 0;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 700;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary:after {
+        content: '+';
+        font-family: Arial;
+        font-weight: 400;
+        font-size: 23px;
+        color: var(--faint);
+      }
+      details[open] summary:after {
+        content: '−';
+      }
+      details p {
+        font-size: 14px;
+        padding: 0 0 22px;
+        line-height: 2;
+      }
+      .download-block {
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        border: 1px solid var(--line);
+        border-radius: 30px;
+        padding: 60px 24px;
+        background: radial-gradient(ellipse at 50% 0, #466da436, transparent 70%), var(--surface);
+      }
+      .download-block img {
+        width: 72px;
+        height: 72px;
+        border-radius: 21px;
+        margin-bottom: 10px;
+        box-shadow: 0 12px 35px #0003;
+      }
+      .download-block h2 {
+        font-size: clamp(29px, 4vw, 45px);
+        margin: 5px 0 10px;
+      }
+      .download-block p {
+        font-size: 15px;
+        margin-bottom: 25px;
+      }
+      .download-block .download-caption {
+        font-size: 11px;
+        margin-top: 14px;
+        margin-bottom: 0;
+        color: var(--faint);
+      }
+      .download-secondary {
+        font-size: 12px;
+        display: block;
+        width: fit-content;
+        margin: 20px auto 0;
+        color: var(--muted);
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 30px 0 37px;
+        border-top: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--faint);
+        margin-top: 80px;
+      }
+      .footer .brand img {
+        width: 35px;
+        height: 35px;
+        border-radius: 10px;
+      }
+      .footer .brand b {
+        font-size: 18px;
+        color: var(--text);
+      }
+      .footer-links {
+        display: flex;
+        gap: 25px;
+      }
+      .footer a:hover {
+        color: var(--text);
+      }
+      .bottom-download {
+        display: none;
+      }
+      .reveal {
+        animation: appear 0.7s ease both;
+      }
+      @keyframes appear {
+        from {
+          opacity: 0;
+          transform: translateY(15px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @media (min-width: 1450px) {
+        .hero-grid {
+          min-height: 780px;
+        }
+        .phone-stage {
+          transform: scale(1.05);
+        }
+      }
+      @media (max-width: 1050px) {
+        .wrap {
+          width: calc(100% - 48px);
+        }
+        .nav-links {
+          gap: 19px;
+        }
+        .hero-grid {
+          gap: 15px;
+        }
+        .hero h1 {
+          font-size: 59px;
+        }
+        .float-one {
+          left: -10px;
+          top: 57px;
+        }
+        .float-two {
+          right: -2px;
+          bottom: 84px;
+        }
+        .float-card {
+          min-width: 155px;
+          padding: 10px;
+          font-size: 10px;
+        }
+        .float-card i {
+          width: 30px;
+          height: 30px;
+        }
+        .hero-copy > p {
+          font-size: 16px;
+        }
+        .hero-proof {
+          gap: 13px;
+        }
+        .hero-proof strong {
+          font-size: 12px;
+        }
+        .workflow-grid {
+          gap: 50px;
+        }
+        .appearance {
+          gap: 40px;
+        }
+        .faq {
+          gap: 50px;
+        }
+        .independent {
+          gap: 30px;
+        }
+      }
+      @media (max-width: 800px) {
+        .nav {
+          min-height: 75px;
+          gap: 15px;
+        }
+        .nav .brand b {
+          font-size: 21px;
+        }
+        .nav .brand img {
+          width: 39px;
+          height: 39px;
+        }
+        .nav-links {
+          gap: 17px;
+          font-size: 12px;
+        }
+        .nav .button.small {
+          display: none;
+        }
+        .hero-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+          padding-top: 47px;
+          padding-bottom: 75px;
+        }
+        .hero-copy {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .hero h1 {
+          font-size: 64px;
+          margin: 21px 0;
+        }
+        .hero-copy > p {
+          max-width: 490px;
+        }
+        .hero-buttons {
+          justify-content: center;
+        }
+        .hero-meta {
+          justify-content: center;
+        }
+        .hero-proof {
+          justify-content: center;
+          width: 100%;
+          margin-top: 27px;
+          padding-top: 19px;
+        }
+        .phone-stage {
+          margin: 32px auto 0;
+          width: 400px;
+          max-width: 100%;
+        }
+        .phone {
+          transform: rotate(-3deg);
+        }
+        .float-one {
+          left: -5px;
+          top: 85px;
+        }
+        .float-two {
+          right: -5px;
+          bottom: 95px;
+        }
+        .trust-strip {
+          grid-template-columns: 1fr 1fr;
+          gap: 24px;
+          padding: 30px 0;
+        }
+        .trust-item {
+          font-size: 12px;
+        }
+        .section {
+          padding-top: 72px;
+          padding-bottom: 72px;
+        }
+        .section-head {
+          display: block;
+          margin-bottom: 28px;
+        }
+        .section-head > p {
+          max-width: 500px;
+          margin-top: 14px;
+        }
+        .features {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .feature {
+          padding: 23px;
+        }
+        .feature h3 {
+          font-size: 18px;
+        }
+        .feature p {
+          font-size: 13px;
+        }
+        .workflow-grid {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+        .workflow h2 {
+          max-width: none;
+        }
+        .workflow-copy > p {
+          max-width: 520px;
+          margin: 12px 0 20px;
+        }
+        .steps {
+          max-width: 550px;
+        }
+        .step p {
+          max-width: none;
+        }
+        .appearance {
+          grid-template-columns: 1fr;
+          gap: 35px;
+        }
+        .appearance-copy {
+          order: -1;
+        }
+        .appearance-copy > p {
+          max-width: 550px;
+        }
+        .appearance-panel {
+          padding: 30px;
+        }
+        .independent {
+          grid-template-columns: 1fr;
+          padding: 28px;
+          gap: 25px;
+        }
+        .faq {
+          grid-template-columns: 1fr;
+          gap: 27px;
+        }
+        .faq-intro p {
+          max-width: none;
+        }
+        .footer {
+          flex-wrap: wrap;
+        }
+        .footer > p {
+          width: 100%;
+          text-align: center;
+          order: 3;
+        }
+        .footer-links {
+          margin-right: auto;
+        }
+      }
+      @media (max-width: 480px) {
+        .wrap {
+          width: calc(100% - 36px);
+        }
+        .nav {
+          min-height: 70px;
+        }
+        .brand small {
+          font-size: 8px;
+          letter-spacing: 1.7px;
+        }
+        .brand {
+          gap: 9px;
+        }
+        .nav-links {
+          position: absolute;
+          top: 69px;
+          right: 0;
+          left: 0;
+          padding: 20px;
+          background: var(--surface);
+          border-bottom: 1px solid var(--line);
+          display: none;
+          justify-content: space-around;
+          font-size: 14px;
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .mobile-menu {
+          display: inline-flex;
+        }
+        .nav-actions {
+          gap: 7px;
+        }
+        .icon-button {
+          width: 38px;
+          height: 38px;
+        }
+        .hero-grid {
+          padding-top: 35px;
+          padding-bottom: 65px;
+        }
+        .hero h1 {
+          font-size: 49px;
+          letter-spacing: -1px;
+          line-height: 1.4;
+        }
+        .hero-copy > p {
+          font-size: 15px;
+          max-width: 330px;
+        }
+        .pill {
+          font-size: 11px;
+        }
+        .hero-buttons {
+          gap: 9px;
+          margin-top: 25px;
+        }
+        .hero-buttons .button {
+          min-height: 49px;
+          padding: 10px 17px;
+          font-size: 14px;
+        }
+        .hero-buttons svg {
+          width: 19px;
+        }
+        .hero-meta {
+          gap: 11px;
+          font-size: 10px;
+        }
+        .hero-proof {
+          gap: 10px;
+        }
+        .hero-proof strong {
+          font-size: 11px;
+        }
+        .hero-proof p {
+          font-size: 10px;
+        }
+        .proof-mark {
+          width: 31px;
+          height: 31px;
+          flex-shrink: 0;
+        }
+        .proof-mark svg {
+          width: 19px;
+        }
+        .phone-stage {
+          width: 340px;
+          margin-top: 33px;
+          transform: scale(0.94);
+          transform-origin: top center;
+          margin-bottom: -33px;
+        }
+        .float-card {
+          font-size: 10px;
+          padding: 10px;
+          min-width: 140px;
+          border-radius: 12px;
+        }
+        .float-card small {
+          font-size: 8px;
+        }
+        .float-one {
+          left: -9px;
+          top: 87px;
+        }
+        .float-two {
+          right: -9px;
+          bottom: 81px;
+        }
+        .orbit {
+          inset: 90px 0;
+        }
+        .float-card i {
+          width: 26px;
+          height: 26px;
+        }
+        .float-card svg {
+          width: 17px;
+          height: 17px;
+        }
+        .trust-strip {
+          gap: 19px 10px;
+          padding: 26px 0;
+        }
+        .trust-item {
+          gap: 8px;
+          font-size: 11px;
+          justify-content: flex-start;
+        }
+        .trust-item svg {
+          width: 19px;
+        }
+        .section {
+          padding-top: 58px;
+          padding-bottom: 58px;
+        }
+        .section h2 {
+          font-size: 28px;
+        }
+        .section-head > p {
+          font-size: 14px;
+        }
+        .features {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        .feature {
+          padding: 23px;
+        }
+        .feature h3 {
+          margin-top: 17px;
+          font-size: 20px;
+        }
+        .feature p {
+          font-size: 14px;
+        }
+        .feature-tags {
+          margin-top: 18px;
+        }
+        .feature i {
+          width: 43px;
+          height: 43px;
+        }
+        .eyebrow {
+          font-size: 12px;
+        }
+        .appearance-panel {
+          padding: 22px;
+        }
+        .preview-card {
+          padding: 22px;
+        }
+        .swatches {
+          gap: 13px;
+        }
+        .swatches button {
+          width: 34px;
+          height: 34px;
+        }
+        .independent {
+          padding: 23px;
+          gap: 22px;
+        }
+        .independent h2 {
+          font-size: 25px;
+        }
+        .account-options {
+          gap: 9px;
+        }
+        .account-option {
+          padding: 17px 12px;
+        }
+        .account-option h3 {
+          font-size: 14px;
+        }
+        .account-option p {
+          font-size: 11px;
+        }
+        .small-note {
+          text-align: right;
+        }
+        .faq-list summary {
+          font-size: 14px;
+          padding: 18px 0;
+        }
+        .faq-list p {
+          font-size: 13px;
+        }
+        .download-block {
+          padding: 37px 20px;
+        }
+        .download-block p {
+          font-size: 14px;
+        }
+        .download-block h2 {
+          font-size: 29px;
+        }
+        .footer {
+          margin-top: 55px;
+          padding-bottom: 100px;
+        }
+        .footer-links {
+          gap: 16px;
+          font-size: 11px;
+        }
+        .footer .brand b {
+          font-size: 16px;
+        }
+        .bottom-download {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 15px;
+          position: fixed;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          padding: 11px 18px max(11px, env(safe-area-inset-bottom));
+          background: var(--header);
+          border-top: 1px solid var(--line);
+          backdrop-filter: blur(20px);
+          z-index: 15;
+          transform: translateY(110%);
+          transition: transform 0.25s;
+        }
+        .bottom-download.visible {
+          transform: none;
+        }
+        .bottom-download b {
+          font-size: 14px;
+          display: block;
+        }
+        .bottom-download small {
+          color: var(--muted);
+          font-size: 10px;
+        }
+        .bottom-download .button {
+          padding: 9px 20px;
+          min-height: 43px;
+          font-size: 13px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *:before,
+        *:after {
+          animation: none !important;
+          transition: none !important;
+        }
+        .phone,
+        .phone:hover {
+          transform: none;
+        }
+      }
+      /* Avvan 2.1 */
+      :root {
+        --bg: #070e1b;
+        --surface: #0e192c;
+        --raised: #14243d;
+        --muted: #afbed5;
+        --faint: #93a9c6;
+        --accent: #b8d5ff;
+        --line: #26364d;
+        --header: #070e1be6;
+        --shimmer: #d9e7ff;
+        --brand: #335faf;
+        --ink: #091a34;
+      }
+      :root[data-theme='light'] {
+        --shimmer: #375f9b;
+        --faint: #526884;
+        --brand: #23589a;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .wrap {
+        width: min(1160px, calc(100% - 72px));
+      }
+      .nav {
+        min-height: 79px;
+      }
+      .brand {
+        gap: 11px;
+      }
+      .brand small {
+        font-size: 9px;
+        letter-spacing: 2.45px;
+        color: var(--muted);
+      }
+      .brand b {
+        font-size: 22px;
+      }
+      .nav-links {
+        font-size: 15px;
+        gap: 28px;
+      }
+      .nav-actions .button.small {
+        background: var(--raised);
+        color: var(--accent);
+        border-color: var(--line);
+      }
+      .icon-button,
+      .nav .button.small {
+        border-radius: 13px;
+      }
+      .icon-button svg {
+        width: 20px;
+        height: 20px;
+      }
+      .hero {
+        isolation: isolate;
+        background: radial-gradient(65% 80% at 27% 47%, #1b355a4f, transparent), var(--bg);
+      }
+      .hero:before {
+        background: url(silver-wave.webp) left 52%/100% 100% no-repeat;
+        width: auto;
+        height: auto;
+        inset: 0 25% 0 0;
+        mix-blend-mode: screen;
+        opacity: 0.95;
+      }
+      .hero:after {
+        display: none;
+      }
+      [data-theme='light'] .hero:before {
+        mix-blend-mode: multiply;
+        filter: invert(1) hue-rotate(180deg);
+        opacity: 0.73;
+      }
+      [data-theme='light'] .hero {
+        background: var(--bg);
+      }
+      .hero-grid {
+        grid-template-columns: 1.15fr 1fr;
+        gap: 56px;
+        min-height: 700px;
+        max-height: unset;
+        padding-block: 42px 54px;
+      }
+      .hero h1 {
+        font-size: clamp(50px, 5.1vw, 73px);
+        line-height: 1.43;
+        letter-spacing: -1.5px;
+        margin: 22px 0 20px;
+      }
+      .silver {
+        background-image: linear-gradient(113deg, #89b0f0 2%, #d6e6ff 46%, #afc5e5 91%);
+      }
+      .hero-copy > p {
+        font-size: 18px;
+        line-height: 1.98;
+        max-width: 465px;
+      }
+      .news-link {
+        display: inline-flex;
+        gap: 11px;
+        align-items: center;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .news-link b {
+        color: var(--accent);
+        border-inline-end: 1px solid var(--line);
+        padding-inline-end: 11px;
+      }
+      .news-link .status-dot {
+        width: 7px;
+        height: 7px;
+        box-shadow: 0 0 0 5px #8bdbc014;
+      }
+      .news-link svg {
+        height: 16px;
+        width: 16px;
+        color: var(--accent);
+        transition: transform 0.2s;
+      }
+      .news-link:hover svg {
+        transform: translateX(-4px);
+      }
+      .hero-buttons {
+        margin: 32px 0 20px;
+        align-items: center;
+      }
+      .hero-buttons .button,
+      .install-actions .button {
+        font-size: 16px;
+        min-height: 55px;
+        border-radius: 15px;
+      }
+      .button svg {
+        width: 21px;
+        height: 21px;
+      }
+      .hero-buttons .primary,
+      .install-actions .primary {
+        background: linear-gradient(122deg, #9ec4ff, #dfebff);
+        color: #0a213e;
+        box-shadow:
+          0 12px 38px #547fc321,
+          inset 0 1px #fff7;
+      }
+      .hero-buttons .secondary {
+        color: var(--text);
+        background: var(--surface);
+      }
+      [data-theme='light'] .hero-buttons .primary,
+      [data-theme='light'] .install-actions .primary {
+        background: linear-gradient(132deg, #245896, #163969);
+        color: #fff;
+      }
+      .hero-meta {
+        gap: 13px;
+        font-size: 14px;
+      }
+      .hero-meta i {
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: var(--faint);
+      }
+      .hero-meta bdi {
+        font-weight: 700;
+        color: var(--muted);
+      }
+      .phone-stage {
+        scroll-margin-top: 16px;
+      }
+      .phone {
+        border-radius: 47px;
+        transform: rotate(-4.5deg);
+        padding: 7px;
+        width: 300px;
+        min-width: 300px;
+        height: 580px;
+        background: linear-gradient(
+          135deg,
+          #eef5ff 0,
+          #46536b 11%,
+          #a9b8d4 33%,
+          #1d2735 59%,
+          #4b6283 76%,
+          #cddbf4 96%
+        );
+        box-shadow:
+          inset 0 0 0 2px #c9dbf47d,
+          inset 0 0 0 4px #171f2d,
+          1px 1px 0 1px #465568,
+          4px 7px 0 0 #1b273b,
+          10px 30px 64px #0006;
+        overflow: visible;
+      }
+      .phone:hover,
+      .phone:focus-within {
+        transform: rotate(0deg);
+      }
+      .phone-screen {
+        border-radius: 40px;
+        box-shadow: 0 0 0 2px #030915;
+      }
+      .status {
+        height: 33px;
+      }
+      .phone-head {
+        padding: 6px 17px 10px;
+      }
+      .phone-head small {
+        font-size: 11px;
+      }
+      .phone-head b {
+        font-size: 17px;
+      }
+      .balance-card {
+        background: linear-gradient(121deg, #274974, #172c4b);
+        padding: 14px 14px 8px;
+        border-radius: 17px;
+      }
+      .balance-card > p,
+      .balance-card .up {
+        font-size: 11px;
+      }
+      .balance-card strong {
+        margin: 0 0 4px;
+        font-size: 25px;
+      }
+      .mini-chart {
+        margin-top: 4px;
+        height: 37px;
+        display: block;
+      }
+      .mini-actions {
+        margin: 13px 0;
+      }
+      .mini-actions button {
+        font-size: 11px;
+        gap: 3px;
+      }
+      .mini-title {
+        margin: 8px 0 3px;
+        font-weight: bold;
+        font-size: 12px;
+      }
+      .mini-row {
+        padding: 7px 0;
+        font-size: 11px;
+      }
+      .mini-row small,
+      .mini-title span {
+        font-size: 10px;
+      }
+      .mini-row strong {
+        font-size: 11px;
+      }
+      .mini-row .avatar {
+        height: 31px;
+        width: 31px;
+      }
+      .mini-row .avatar svg {
+        width: 17px;
+        height: 17px;
+      }
+      .demo-note {
+        bottom: -40px;
+        font-size: 12px;
+      }
+      .phone-tabs {
+        padding: 7px 11px 10px;
+        gap: 2px;
+      }
+      .phone-tabs button {
+        font-size: 10px;
+        justify-content: center;
+        padding: 4px;
+        gap: 1px;
+      }
+      .phone-tabs button[aria-selected='true'] {
+        background: color-mix(in srgb, var(--p-accent) 12%, transparent);
+      }
+      .demo-view {
+        padding: 0 15px;
+      }
+      .demo-notice {
+        font-size: 11px;
+      }
+      .demo-item p,
+      .invoice-person small,
+      .demo-message {
+        font-size: 11px !important;
+      }
+      .demo-confirm,
+      .invoice-person,
+      .demo-item h4 {
+        font-size: 13px;
+      }
+      .qty-buttons button {
+        width: 35px;
+        height: 35px;
+      }
+      .qty-buttons button:disabled {
+        opacity: 0.45;
+      }
+      .calendar-grid button {
+        font-size: 12px;
+        min-height: 31px;
+      }
+      .calendar-event small {
+        font-size: 10px;
+      }
+      .org-box {
+        border: 1px solid var(--p-line);
+        border-radius: 14px;
+        padding: 15px;
+        background: var(--p-panel);
+        margin-bottom: 17px;
+      }
+      .org-box > div {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+      }
+      .org-box strong {
+        color: var(--p-accent);
+      }
+      .org-box progress {
+        height: 8px;
+        display: block;
+        width: 100%;
+        accent-color: var(--p-accent);
+        margin: 11px 0;
+      }
+      .org-box small {
+        color: var(--p-muted);
+        font-size: 11px;
+      }
+      .sync-tip {
+        color: var(--p-accent);
+        display: flex;
+        gap: 9px;
+        align-items: center;
+        font-size: 11px;
+        margin-top: 12px;
+      }
+      .sync-tip svg {
+        width: 19px;
+      }
+      .phone[data-mode='light'] .green {
+        color: #146c4a;
+      }
+      .trust-item {
+        font-size: 15px;
+      }
+      .trust-strip {
+        padding-block: 27px;
+      }
+      .workspace {
+        display: grid;
+        grid-template-columns: 1fr 1.06fr;
+        gap: 80px;
+        align-items: center;
+        border-bottom: 1px solid var(--line);
+      }
+      .space-copy > p {
+        max-width: 450px;
+        line-height: 2.05;
+        font-size: 16px;
+      }
+      .space-picker {
+        display: flex;
+        gap: 5px;
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        width: max-content;
+        padding: 5px;
+        background: var(--surface);
+        margin-top: 26px;
+      }
+      .space-picker button {
+        display: inline-flex;
+        gap: 9px;
+        align-items: center;
+        padding: 10px 19px;
+        background: none;
+        border: 0;
+        color: var(--muted);
+        font-size: 14px;
+        border-radius: 11px;
+        font-weight: 700;
+      }
+      .space-picker svg {
+        width: 19px;
+        height: 19px;
+      }
+      .space-picker button[aria-pressed='true'] {
+        background: var(--accent);
+        color: var(--ink);
+      }
+      .guide {
+        border: 1px solid var(--line);
+        background: radial-gradient(75% 105% at 90% 10%, #4877ba1c, transparent), var(--surface);
+        border-radius: 25px;
+        padding: 31px 37px;
+        min-height: 318px;
+      }
+      .guide-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 16px;
+      }
+      .guide-header h3 {
+        font-size: 21px;
+      }
+      .guide-header svg {
+        color: var(--accent);
+      }
+      .guide-header small {
+        margin-inline-start: auto;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .guide ol {
+        list-style: none;
+        margin: 19px 0 0;
+        padding: 0;
+        counter-reset: step;
+      }
+      .guide li {
+        line-height: 1.95;
+        font-size: 15px;
+        position: relative;
+        padding-inline-start: 31px;
+        counter-increment: step;
+        color: var(--muted);
+      }
+      .guide li:not(:last-child) {
+        margin-bottom: 15px;
+      }
+      .guide li:before {
+        content: counter(step, persian);
+        position: absolute;
+        right: 0;
+        color: var(--accent);
+        font-weight: 700;
+        top: 0;
+      }
+      .guide li b {
+        color: var(--text);
+      }
+      .guide article + article:not([hidden]) {
+        margin-top: 0;
+      }
+      .section {
+        padding-block: 88px;
+      }
+      .section h2 {
+        letter-spacing: -0.35px;
+      }
+      .section-head {
+        align-items: center;
+      }
+      .section-head p {
+        font-size: 16px;
+      }
+      .features {
+        gap: 16px;
+      }
+      .feature {
+        padding: 27px 29px;
+        background: linear-gradient(130deg, transparent, var(--surface));
+        border-radius: 21px;
+      }
+      .feature i {
+        border-radius: 14px;
+      }
+      .feature p {
+        font-size: 15px;
+      }
+      .feature-tags span {
+        font-size: 12px;
+      }
+      .feature-tags {
+        margin-top: 19px;
+      }
+      .feature h3 {
+        font-size: 22px;
+      }
+      .step h3 {
+        font-size: 20px;
+      }
+      .step p,
+      .faq-list details p {
+        font-size: 15px;
+      }
+      .faq-list summary {
+        font-size: 17px;
+      }
+      .workflow-link {
+        font-size: 15px;
+      }
+      .safe-copy {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        border: 1px solid var(--line);
+        padding: 35px 38px;
+        background: linear-gradient(110deg, #29568a21, transparent), var(--surface);
+        border-radius: 24px;
+      }
+      .lock-mark {
+        display: grid;
+        place-items: center;
+        color: var(--accent);
+        background: var(--raised);
+        border-radius: 21px;
+        flex: none;
+        width: 76px;
+        height: 76px;
+      }
+      .lock-mark svg {
+        width: 37px;
+        height: 37px;
+      }
+      .safe-copy p {
+        max-width: 685px;
+        font-size: 15px;
+        line-height: 2;
+      }
+      .safe-copy h2 {
+        font-size: 24px;
+        margin: 0 0 5px;
+      }
+      .safe-copy .button {
+        margin-inline-start: auto;
+        white-space: nowrap;
+        font-size: 14px;
+        color: var(--accent);
+        padding-inline: 18px;
+      }
+      .appearance-panel {
+        background: radial-gradient(ellipse at center, #4171b135, transparent 75%), var(--surface);
+      }
+      .appearance-copy .palette-label,
+      .appearance-note {
+        font-size: 14px;
+      }
+      .mode-picker button {
+        font-size: 15px;
+        min-height: 41px;
+      }
+      .swatches {
+        gap: 16px;
+      }
+      .swatches button {
+        width: 39px;
+        height: 39px;
+      }
+      .preview-card .sample,
+      .preview-bar span {
+        font-size: 12px;
+      }
+      .preview-card small {
+        font-size: 15px;
+      }
+      .preview-card strong {
+        font-size: 34px;
+      }
+      .preview-card {
+        max-width: 385px;
+      }
+      .download-block {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: right;
+        padding: 48px 75px;
+        gap: 34px;
+        background:
+          linear-gradient(to left, var(--surface) 15%, transparent),
+          url(silver-wave.webp) center left/68% 127% no-repeat,
+          var(--surface);
+        background-blend-mode: normal, screen, normal;
+      }
+      .download-block h2 {
+        font-size: 37px;
+        line-height: 1.5;
+      }
+      .download-block .install-main > img {
+        width: 60px;
+        height: 60px;
+        display: block;
+        margin: 0 0 14px;
+        border-radius: 16px;
+      }
+      .download-block .install-main p {
+        font-size: 16px;
+        margin: 0 0 19px;
+      }
+      .install-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 11px;
+      }
+      .install-actions .button {
+        background-color: var(--raised);
+        color: var(--text);
+        padding-inline: 21px;
+      }
+      .install-actions .button.primary {
+        color: var(--ink);
+      }
+      .install-actions .button:hover {
+        filter: brightness(1.1);
+      }
+      .download-secondary {
+        margin: 19px 0 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        text-decoration: none;
+        color: var(--accent);
+      }
+      .download-secondary svg {
+        width: 16px;
+        height: 16px;
+      }
+      .scan {
+        text-align: center;
+      }
+      .scan b,
+      .scan span {
+        display: block;
+      }
+      .scan b {
+        font-size: 17px;
+      }
+      .scan span {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .scan img {
+        width: 164px;
+        height: 164px;
+        border-radius: 16px;
+        display: block;
+        margin: 0 auto 12px;
+      }
+      .install-main #copy-note {
+        font-size: 14px;
+        color: var(--accent);
+        margin: 12px 0 0;
+      }
+      .install-main #copy-note:empty {
+        display: none;
+      }
+      #copy-note input {
+        display: block;
+        max-width: 100%;
+        width: 360px;
+        background: var(--raised);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--text);
+        padding: 6px;
+      }
+      .footer {
+        font-size: 14px;
+        margin-top: 66px;
+        padding-block: 30px;
+      }
+      .footer > .brand {
+        flex-shrink: 0;
+      }
+      @media (min-width: 1440px) {
+        .hero-grid {
+          min-height: 765px;
+        }
+        .phone-stage {
+          transform: scale(1.06);
+        }
+        .hero:before {
+          right: 32%;
+        }
+      }
+      @media (max-width: 1050px) {
+        .wrap {
+          width: calc(100% - 54px);
+        }
+        .nav-links {
+          gap: 17px;
+          font-size: 14px;
+        }
+        .nav {
+          gap: 18px;
+        }
+        .workspace {
+          gap: 44px;
+        }
+        .hero-grid {
+          gap: 20px;
+          min-height: 678px;
+          grid-template-columns: 1.13fr 1fr;
+        }
+        .hero h1 {
+          font-size: clamp(43px, 5.3vw, 54px);
+        }
+        .hero-copy > p {
+          font-size: 17px;
+        }
+        .hero-buttons .button {
+          font-size: 15px;
+          padding-inline: 18px;
+        }
+        .guide {
+          padding: 25px;
+        }
+        .safe-copy {
+          padding: 32px;
+          gap: 17px;
+        }
+        .download-block {
+          padding: 46px 56px;
+        }
+        .faq {
+          gap: 48px;
+        }
+        .lock-mark {
+          width: 58px;
+          height: 58px;
+        }
+        .nav-actions .button.small {
+          display: none;
+        }
+      }
+      @media (max-width: 800px) {
+        .wrap {
+          width: calc(100% - 48px);
+        }
+        .nav-links {
+          display: none;
+          position: absolute;
+          inset: 74px 0 auto;
+          flex-wrap: wrap;
+          gap: 9px 24px;
+          background: var(--surface);
+          justify-content: flex-start;
+          border-bottom: 1px solid var(--line);
+          padding: 19px 25px;
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .mobile-menu,
+        .nav-actions .button.small {
+          display: inline-flex;
+        }
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 15px;
+          padding: 43px 0 76px;
+        }
+        .hero h1 {
+          font-size: clamp(44px, 8.4vw, 63px);
+          margin-block: 14px 15px;
+        }
+        .hero:before {
+          background-size: cover;
+          inset: 35% -11% 0 -8%;
+        }
+        .hero-buttons {
+          margin-block: 21px 15px;
+        }
+        .hero-copy > p {
+          font-size: 16px;
+          max-width: 480px;
+          line-height: 1.95;
+        }
+        .phone-stage {
+          margin-top: 29px;
+        }
+        .workspace {
+          grid-template-columns: 1fr;
+          gap: 27px;
+        }
+        .section {
+          padding-block: 63px;
+        }
+        .space-copy > p {
+          max-width: none;
+        }
+        .safe-copy {
+          padding: 26px;
+          flex-wrap: wrap;
+        }
+        .safe-copy .button {
+          margin-inline-start: 0;
+        }
+        .safe-copy p {
+          font-size: 14px;
+        }
+        .lock-mark {
+          width: 47px;
+          height: 47px;
+          border-radius: 13px;
+        }
+        .lock-mark svg {
+          height: 26px;
+          width: 26px;
+        }
+        .safe-copy h2 {
+          font-size: 22px;
+        }
+        .download-block {
+          padding: 38px 28px;
+        }
+        .install-actions .button {
+          font-size: 14px;
+          padding-inline: 13px;
+          min-height: 47px;
+        }
+        .scan img {
+          width: 123px;
+          height: 123px;
+        }
+        .scan b {
+          font-size: 15px;
+        }
+        .scan span {
+          font-size: 12px;
+        }
+        .scan {
+          flex-shrink: 0;
+        }
+        .download-block h2 {
+          font-size: 30px;
+        }
+        .download-block .install-main p {
+          font-size: 14px;
+        }
+        .feature {
+          padding: 23px;
+        }
+        .footer {
+          margin-top: 50px;
+          font-size: 13px;
+        }
+        .guide {
+          min-height: 0;
+        }
+        .hero-grid > * {
+          min-width: 0;
+        }
+        .phone {
+          transform: rotate(-2.5deg);
+        }
+      }
+      @media (max-width: 600px) {
+        .wrap {
+          width: calc(100% - 36px);
+        }
+        .nav {
+          min-height: 68px;
+          gap: 10px;
+        }
+        .nav-links {
+          inset-block-start: 67px;
+        }
+        .nav .brand b {
+          font-size: 19px;
+        }
+        .nav .brand small {
+          font-size: 8px;
+          letter-spacing: 1.8px;
+        }
+        .brand {
+          gap: 9px;
+        }
+        .nav-actions {
+          gap: 7px;
+        }
+        .nav .button.small {
+          display: none;
+        }
+        .hero-grid {
+          padding-top: 34px;
+        }
+        .hero h1 {
+          font-size: clamp(36px, 9.7vw, 49px);
+          letter-spacing: -0.75px;
+          line-height: 1.5;
+        }
+        .hero-copy > p {
+          font-size: 15px;
+          max-width: 385px;
+        }
+        .news-link {
+          font-size: 13px;
+        }
+        .hero-meta {
+          font-size: 12px;
+          gap: 10px;
+        }
+        .hero-buttons {
+          gap: 9px;
+        }
+        .hero-buttons .button {
+          font-size: 14px;
+          padding: 10px 16px;
+          min-height: 48px;
+          gap: 7px;
+        }
+        .phone-stage {
+          transform: none;
+          width: 100%;
+          margin: 21px auto 0;
+        }
+        .demo-note {
+          bottom: -39px;
+        }
+        .trust-item {
+          font-size: 12px;
+          gap: 8px;
+        }
+        .trust-item svg {
+          width: 18px;
+          height: 18px;
+        }
+        .section {
+          padding-block: 51px;
+        }
+        .section h2 {
+          font-size: 27px;
+        }
+        .section-head p,
+        .space-copy > p {
+          font-size: 15px;
+        }
+        .guide {
+          padding: 21px;
+        }
+        .guide-header h3 {
+          font-size: 17px;
+        }
+        .guide li {
+          font-size: 14px;
+          padding-inline-start: 22px;
+        }
+        .guide-header {
+          gap: 8px;
+        }
+        .space-picker {
+          display: grid;
+          width: 100%;
+          grid-template-columns: 1fr 1fr;
+          margin-top: 17px;
+        }
+        .space-picker button {
+          justify-content: center;
+          font-size: 14px;
+          padding: 11px 6px;
+          gap: 6px;
+        }
+        .guide-header small {
+          font-size: 11px;
+        }
+        .workspace {
+          gap: 19px;
+        }
+        .feature {
+          padding: 22px;
+        }
+        .feature h3 {
+          font-size: 19px;
+          margin-top: 16px;
+        }
+        .feature p,
+        .step p,
+        .faq-list details p {
+          font-size: 14px;
+        }
+        .feature-tags {
+          margin-top: 15px;
+        }
+        .feature-tags span {
+          font-size: 11px;
+        }
+        .appearance-panel {
+          padding: 20px;
+        }
+        .swatches {
+          gap: 12px;
+        }
+        .swatches button {
+          width: 34px;
+          height: 34px;
+        }
+        .preview-card strong {
+          font-size: 27px;
+        }
+        .faq-list summary {
+          font-size: 15px;
+        }
+        .faq-list summary:after {
+          font-size: 22px;
+        }
+        .download-block {
+          display: block;
+          text-align: center;
+          padding: 32px 18px;
+          background-size: cover;
+        }
+        .scan {
+          display: none;
+        }
+        .download-block .install-main > img {
+          margin-inline: auto;
+        }
+        .install-actions {
+          justify-content: center;
+          gap: 9px;
+        }
+        .install-actions .button {
+          font-size: 14px;
+          gap: 7px;
+          padding-inline: 15px;
+        }
+        .install-actions svg {
+          width: 18px;
+        }
+        .install-main #copy-note input {
+          width: 100%;
+          min-width: 0;
+        }
+        .footer {
+          padding-bottom: 105px;
+        }
+        .footer-links {
+          gap: 18px;
+        }
+        .bottom-download {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          position: fixed;
+          inset: auto 0 0;
+          gap: 10px;
+          background: var(--header);
+          border-top: 1px solid var(--line);
+          padding: 10px 18px max(10px, env(safe-area-inset-bottom));
+          backdrop-filter: blur(22px);
+          z-index: 15;
+          transform: translateY(110%);
+          visibility: hidden;
+          transition: transform 0.25s;
+        }
+        .bottom-download.visible {
+          transform: none;
+          visibility: visible;
+        }
+        .bottom-download b {
+          display: block;
+          font-size: 15px;
+        }
+        .bottom-download small {
+          display: block;
+          font-size: 11px;
+          color: var(--muted);
+        }
+        .bottom-download .button {
+          padding: 9px 20px;
+          min-height: 43px;
+          font-size: 14px;
+        }
+      }
+      @media (max-width: 370px) {
+        .hero-buttons,
+        .install-actions {
+          width: 100%;
+          gap: 6px;
+        }
+        .hero-buttons .button,
+        .install-actions .button {
+          padding-inline: 10px;
+          font-size: 13px;
+          gap: 5px;
+        }
+        .phone-stage {
+          transform: scale(0.907);
+          transform-origin: center top;
+          margin-bottom: -60px;
+        }
+        .phone {
+          transform: none;
+        }
+        .trust-item {
+          font-size: 11px;
+        }
+        .space-picker button {
+          font-size: 12px;
+        }
+        .preview-card {
+          padding: 16px;
+        }
+        .swatches {
+          gap: 9px;
+        }
+        .swatches button {
+          width: 32px;
+          height: 32px;
+        }
+        .guide {
+          padding: 16px;
+        }
+        .guide-header svg {
+          width: 20px;
+        }
+        .guide-header h3 {
+          font-size: 16px;
+        }
+        .footer .brand img {
+          display: none;
+        }
+        .footer-links {
+          gap: 10px;
+        }
+        .footer .brand b {
+          font-size: 15px;
+        }
+        .footer {
+          gap: 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .phone,
+        .phone:hover {
+          transform: none;
+        }
+      }
+      #demo-home .mini-row { padding: 4px 0; }
+      #demo-home .mini-actions { margin: 10px 0; }
+      #demo-home .balance-card { padding-block: 10px 6px; }
+      #demo-invoice .invoice-person { padding: 9px 12px; margin-bottom: 8px; }
+      #demo-invoice .demo-item { padding: 9px 12px; }
+      #demo-invoice .qty-row { margin-top: 8px; }
+      #demo-invoice .demo-total { padding-top: 7px; margin: 8px 0; }
+      #demo-invoice .demo-message { margin-top: 6px; }
+      @media (hover: none) { .phone { transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .phone, .phone:hover { transform: none; } }
+    </style>
+    <noscript>
+      <style>
+        #try-demo, .space-picker, #site-theme, #copy-install, .mode-picker, .swatches,
+        .mobile-menu, .palette-label, .appearance-note, .demo-note, .phone-tabs, .mini-actions { display:none }
+        #local-guide { margin-top: 2rem; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" /></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24">
+          <path d="M20.5 13a8.7 8.7 0 0 1-9.5-9.5A9 9 0 1 0 20.5 13Z" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" /></symbol>
+        <symbol id="i-receipt" viewBox="0 0 24 24">
+          <path d="M5 3h14v19l-3-2-4 2-4-2-3 2V3zm4 5h6m-6 5h6m-6 4h3" />
+        </symbol>
+        <symbol id="i-people" viewBox="0 0 24 24">
+          <circle cx="9" cy="7" r="4" />
+          <path d="M2 21v-3a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v3M17 3a4 4 0 0 1 0 8m5 10v-3a6 6 0 0 0-4-5" />
+        </symbol>
+        <symbol id="i-box" viewBox="0 0 24 24">
+          <path d="m3 7 9-5 9 5v10l-9 5-9-5V7zm0 0 9 5 9-5m-9 5v10M7.5 4.5l9 5" />
+        </symbol>
+        <symbol id="i-wallet" viewBox="0 0 24 24">
+          <path d="M20 7V3H5a3 3 0 0 0 0 6h17v12H5a3 3 0 0 1-3-3V6m20 7h-6v4h6m-4-2h.1" />
+        </symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24">
+          <path d="M3 5h18v17H3V5zm4-3v6m10-6v6M3 10h18M7 14h1m4 0h1m4 0h1M7 18h1m4 0h1" />
+        </symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 3 6-8m-6 0h6v6" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z" />
+          <path d="m8 12 3 3 5-6" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24">
+          <rect x="6" y="2" width="12" height="20" rx="3" />
+          <path d="M10 5h4m-3 14h2" />
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M4 22v-3a8 8 0 0 1 16 0v3" />
+        </symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24">
+          <path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3Z" />
+        </symbol>
+        <symbol id="i-android" viewBox="0 0 24 24">
+          <path
+            d="m7 3 2 3m8-3-2 3M5 12h14M5 11a7 7 0 0 1 14 0v7H5v-7zm-3 1v5m20-5v5M8 18v4m8-4v4M9 9h.1m5.9 0h.1"
+          />
+        </symbol>
+        <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-8 9 8v12h-7v-8h-4v8H3V10Z" /></symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 16V9a7 7 0 0 1 14 0v7l2 3H3l2-3Zm5 6h4" /></symbol>
+        <symbol id="i-cloud" viewBox="0 0 24 24">
+          <path d="M6 18h12a4 4 0 1 0 .3-8 7 7 0 0 0-13.5-.2A4.2 4.2 0 0 0 6 18Z" />
+        </symbol>
+        <symbol id="i-org" viewBox="0 0 24 24">
+          <path d="M3 21h18M5 21V4a1 1 0 0 1 1-1h9v18m0-13h4l1 1v12M8 7h3m-3 4h3m-3 4h3M9 21v-3" />
+        </symbol>
+        <symbol id="i-link" viewBox="0 0 24 24">
+          <path
+            d="M10 13a5 5 0 0 0 7.1.1l3-3A5 5 0 0 0 13 3l-1.6 1.6M14 11a5 5 0 0 0-7-.1l-3 3A5 5 0 0 0 11 21l1.6-1.6"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <a href="#main" class="skip">رفتن به محتوای اصلی</a>
+    <header class="site-header">
+      <nav class="wrap nav" aria-label="منوی اصلی">
+        <a class="brand" href="#" aria-label="آوان همراه، ابتدای صفحه"
+          ><img src="avvan-logo.webp" alt="" width="44" height="44" /><span
+            ><b>آوان همراه</b><small lang="en" dir="ltr">AVVAN MOBILE</small></span
+          ></a
+        >
+        <div class="nav-links" id="navigation">
+          <a href="#workspaces">فضاهای کاری</a><a href="#features">امکانات</a><a href="#appearance">ظاهر برنامه</a
+          ><a href="#start">راهنمای نصب</a><a href="#faq">پرسش‌ها</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button" id="site-theme" aria-label="انتخاب تم روشن" title="تغییر تم سایت">
+            <svg class="theme-moon"><use href="#i-sun" /></svg
+            ><svg class="theme-sun"><use href="#i-moon" /></svg></button
+          ><a href="#download" class="button small"
+            >دریافت آوان <svg><use href="#i-download" /></svg></a
+          ><button
+            class="icon-button mobile-menu"
+            id="menu-toggle"
+            aria-controls="navigation"
+            aria-expanded="false"
+            aria-label="باز کردن منو"
+          >
+            <svg><use href="#i-menu" /></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy reveal">
+            <a class="news-link" href="#workspaces"
+              ><span class="status-dot"></span><b>تازه در <bdi dir="ltr">۲.۱</bdi></b> دسترسی به ابر سازمان
+              <svg aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+            <h1 id="hero-title">دفتر کسب‌وکارتان،<br /><span class="silver">همیشه همراهتان</span></h1>
+            <p>
+              با آوان همراه فاکتور صادر کنید، ماندهٔ حساب مشتری را ببینید و سررسید چک‌ها را پیگیری کنید. برای کارهای
+              تیمی، از همان گوشی به اطلاعات سازمان دسترسی دارید.
+            </p>
+            <div class="hero-buttons">
+              <a
+                class="button primary apk-link"
+                href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.2.0/avvan-business-2.2.0.apk"
+                ><svg aria-hidden="true"><use href="#i-download" /></svg>دانلود برای اندروید</a
+              ><a class="button secondary" href="#preview" id="try-demo"
+                >امتحان فاکتور <svg aria-hidden="true"><use href="#i-receipt" /></svg
+              ></a>
+            </div>
+            <div class="hero-meta">
+              <span>نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi></span
+              ><i></i><span class="apk-size">۴۶٫۳ مگابایت</span><i></i><span>اندروید ۷ به بالا</span>
+            </div>
+          </div>
+          <div class="phone-stage" id="preview" role="region" aria-label="پیش‌نمایش تعاملی با داده‌های نمونه">
+            <div class="phone" id="demo-phone" data-mode="dark">
+              <div class="phone-screen">
+                <div class="status">
+                  <b>9:41</b
+                  ><span aria-hidden="true"
+                    ><svg viewBox="0 0 58 14" style="width: 49px; height: 14px; stroke-width: 1.4">
+                      <path
+                        d="M2 12v-1m3 1V8m3 4V5m3 7V2m5 3q7-6 14 0m-12 3q5-5 10 0m-8 2q3-2 6 0m-3 2h.1M55 6v2"
+                      />
+                      <rect x="35" y="3" width="17" height="9" rx="2" />
+                      <path d="M38 6h11v3H38z" fill="currentColor" /></svg
+                  ></span>
+                </div>
+                <div class="phone-head">
+                  <div><small id="demo-space">دفتر روی گوشی</small><b id="demo-title">گزارش امروز</b></div>
+                  <img src="avvan-logo.webp" alt="نشان آوان" width="33" height="33" />
+                </div>
+                <div class="demo-view active" id="demo-home" role="tabpanel" aria-labelledby="tab-home">
+                  <div class="balance-card">
+                    <p>دریافتی امروز</p>
+                    <strong>۸٬۴۵۰٬۰۰۰ <small>تومان</small></strong>
+                    <div class="up">
+                      <svg style="width: 12px; height: 12px"><use href="#i-chart" /></svg>جریان نقدی هفت روز گذشته
+                    </div>
+                    <svg viewBox="0 0 240 40" class="mini-chart" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="fill-graph" x1="0" x2="0" y1="0" y2="1">
+                          <stop stop-color="#b8dbff" stop-opacity=".47" />
+                          <stop offset="1" stop-color="#accfff" stop-opacity=".02" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        fill="url(#fill-graph)"
+                        stroke="none"
+                        d="M0 32C31 33 24 8 54 20S85 35 104 20 124 22 144 13 160 4 186 14 222 2 240 2V40H0Z"
+                      />
+                      <path d="M0 32C31 33 24 8 54 20S85 35 104 20 124 22 144 13 160 4 186 14 222 2 240 2" />
+                      <path d="M0 39h240" stroke-opacity=".2" />
+                    </svg>
+                  </div>
+                  <div class="mini-actions">
+                    <button data-open-demo="invoice">
+                      <i
+                        ><svg><use href="#i-receipt" /></svg></i
+                      >فاکتور تازه</button
+                    ><button data-open-demo="calendar">
+                      <i
+                        ><svg><use href="#i-calendar" /></svg></i
+                      >سررسیدها</button
+                    ><button data-open-demo="office">
+                      <i
+                        ><svg><use href="#i-cloud" /></svg></i
+                      >ابر سازمان
+                    </button>
+                  </div>
+                  <div class="mini-title">آخرین فعالیت‌ها <span>امروز</span></div>
+                  <div class="mini-row">
+                    <span class="avatar">ر</span>
+                    <div class="description">فروشگاه رضایی<small>فاکتور فروش · تسویه‌شده</small></div>
+                    <strong class="green">۲٬۴۰۰٬۰۰۰</strong>
+                  </div>
+                  <div class="mini-row">
+                    <span class="avatar">ک</span>
+                    <div class="description">کالای تازه<small>ثبت خرید و افزایش موجودی</small></div>
+                    <strong>۱۲ قلم</strong>
+                  </div>
+                  <div class="mini-row">
+                    <span class="avatar"
+                      ><svg style="width: 15px"><use href="#i-bell" /></svg
+                    ></span>
+                    <div class="description">پیگیری مشتری<small>یادآوری تماس</small></div>
+                    <strong>امروز</strong>
+                  </div>
+                </div>
+                <div class="demo-view" id="demo-invoice" role="tabpanel" aria-labelledby="tab-invoice" hidden>
+                  <div class="demo-notice">پیش‌نمایش · اطلاعات و مبالغ نمونه‌اند</div>
+                  <div class="invoice-person"><b>فروشگاه رضایی</b><small>مشتری انتخاب‌شده</small></div>
+                  <div class="demo-item">
+                    <h4>قهوه عربیکا</h4>
+                    <p>هر بسته · ۸۵۰٬۰۰۰ تومان</p>
+                    <div class="qty-row">
+                      <span>تعداد</span>
+                      <div class="qty-buttons">
+                        <button id="qty-less" aria-label="کاهش تعداد کالا">−</button
+                        ><b id="qty-value" aria-live="polite">۱</b
+                        ><button id="qty-more" aria-label="افزایش تعداد کالا">+</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mini-row">
+                    <div class="description">تخفیف</div>
+                    <strong>۰ تومان</strong>
+                  </div>
+                  <div class="demo-total">
+                    <span>جمع فاکتور · تومان</span><strong id="invoice-total" aria-live="polite">۸۵۰٬۰۰۰</strong>
+                  </div>
+                  <button class="demo-confirm" id="review-invoice">
+                    مرور فاکتور <span aria-hidden="true">←</span>
+                  </button>
+                  <p class="demo-message" id="invoice-message" aria-live="polite">
+                    تعداد را تغییر دهید و جمع فاکتور را ببینید.
+                  </p>
+                </div>
+                <div class="demo-view" id="demo-calendar" role="tabpanel" aria-labelledby="tab-calendar" hidden>
+                  <div class="demo-notice">پیش‌نمایش · تقویم شمسی به وقت ایران</div>
+                  <div class="demo-calendar-title">
+                    <b id="calendar-month">تقویم شمسی</b><svg><use href="#i-calendar" /></svg>
+                  </div>
+                  <div class="calendar-grid" id="calendar-grid" aria-label="روزهای ماه شمسی"></div>
+                  <div class="calendar-event">
+                    <b id="selected-date">امروز</b><small>مشتری، چک و پیگیری‌ها؛ در یک نگاه</small>
+                  </div>
+                </div>
+                <div class="demo-view" id="demo-office" role="tabpanel" aria-labelledby="tab-office" hidden>
+                  <div class="demo-notice">نمونهٔ سازمان · داده‌ها نمایشی‌اند</div>
+                  <div class="org-box">
+                    <div><b>ظرفیت طرح</b><strong>۶۲٪</strong></div>
+                    <progress value="62" max="100" aria-label="درصد مصرف طرح"></progress
+                    ><small>۳۸۰ مورد از ۱٬۰۰۰ مورد باقی مانده</small>
+                  </div>
+                  <div class="mini-title">دسترسی سریع <span>نمونه</span></div>
+                  <div class="mini-row">
+                    <span class="avatar"
+                      ><svg aria-hidden="true"><use href="#i-people" /></svg
+                    ></span>
+                    <div class="description">مشتری‌ها<small>ثبت و پیگیری تماس</small></div>
+                    <strong>۲۴۰</strong>
+                  </div>
+                  <div class="mini-row">
+                    <span class="avatar"
+                      ><svg aria-hidden="true"><use href="#i-box" /></svg
+                    ></span>
+                    <div class="description">انبار<small>مشاهدهٔ فهرست کالاها</small></div>
+                    <strong>۳۸۰</strong>
+                  </div>
+                  <div class="sync-tip">
+                    <svg aria-hidden="true"><use href="#i-cloud" /></svg>۲ تغییر در انتظار همگام‌سازی
+                  </div>
+                </div>
+                <div class="phone-tabs" role="tablist" aria-label="بخش‌های پیش‌نمایش">
+                  <button id="tab-home" role="tab" aria-controls="demo-home" aria-selected="true" data-demo="home">
+                    <svg><use href="#i-home" /></svg>امروز</button
+                  ><button
+                    id="tab-invoice"
+                    role="tab"
+                    aria-controls="demo-invoice"
+                    aria-selected="false"
+                    data-demo="invoice"
+                    tabindex="-1"
+                  >
+                    <svg><use href="#i-receipt" /></svg>فاکتور</button
+                  ><button
+                    id="tab-calendar"
+                    role="tab"
+                    aria-controls="demo-calendar"
+                    aria-selected="false"
+                    data-demo="calendar"
+                    tabindex="-1"
+                  >
+                    <svg><use href="#i-calendar" /></svg>تقویم</button
+                  ><button
+                    id="tab-office"
+                    role="tab"
+                    aria-controls="demo-office"
+                    aria-selected="false"
+                    data-demo="office"
+                    tabindex="-1"
+                  >
+                    <svg aria-hidden="true"><use href="#i-cloud" /></svg>سازمان
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <p class="demo-note">پیش‌نمایش تعاملی با اطلاعات نمونه</p>
+          </div>
+        </div>
+      </section>
+      <div class="wrap trust-strip">
+        <div class="trust-item">
+          <svg aria-hidden="true"><use href="#i-calendar" /></svg>تقویم شمسی
+        </div>
+        <div class="trust-item">
+          <svg aria-hidden="true"><use href="#i-phone" /></svg>شروع بدون حساب
+        </div>
+        <div class="trust-item">
+          <svg aria-hidden="true"><use href="#i-cloud" /></svg>دسترسی به سازمان
+        </div>
+        <div class="trust-item">
+          <svg aria-hidden="true"><use href="#i-shield" /></svg>پشتیبان رمزگذاری‌شده
+        </div>
+      </div>
+      <section class="wrap section workspace" id="workspaces" aria-labelledby="space-title">
+        <div class="space-copy">
+          <span class="eyebrow">فضاهای کاری آوان</span>
+          <h2 id="space-title">دفتر شخصی یا ابر سازمان؟</h2>
+          <p>
+            از بالای صفحه بین دو فضا جابه‌جا شوید. اطلاعات دفتر روی گوشی جدا می‌ماند و با ورود به حساب به سازمان
+            منتقل نمی‌شود.
+          </p>
+          <div class="space-picker" role="group" aria-label="راهنمای فضای کاری">
+            <button aria-pressed="true" data-space="team" aria-controls="team-guide">
+              <svg aria-hidden="true"><use href="#i-cloud" /></svg>ابر سازمان</button
+            ><button aria-pressed="false" data-space="local" aria-controls="local-guide">
+              <svg aria-hidden="true"><use href="#i-phone" /></svg>دفتر روی گوشی
+            </button>
+          </div>
+        </div>
+        <div class="guide">
+          <article id="team-guide">
+            <div class="guide-header">
+              <svg aria-hidden="true"><use href="#i-org" /></svg>
+              <h3>با حساب آوان</h3>
+              <small>نیازمند اینترنت</small>
+            </div>
+            <ol>
+              <li><b>سازمانتان را انتخاب کنید.</b> با «شخصی‌سازی» بخش‌های پرکاربرد را بالای فهرست بیاورید.</li>
+              <li>
+                <b>مشتری را پیدا کنید.</b> در بخش‌های مجاز جست‌وجو کنید و با دسترسی لازم، مشتری، وظیفه یا نتیجهٔ تماس
+                را ثبت کنید.
+              </li>
+              <li><b>نام طرح را لمس کنید.</b> ظرفیت باقی‌ماندهٔ بخش‌ها و تغییرات در انتظار همگام‌سازی را ببینید.</li>
+            </ol>
+          </article>
+          <article id="local-guide">
+            <div class="guide-header">
+              <svg aria-hidden="true"><use href="#i-phone" /></svg>
+              <h3>بدون ساخت حساب</h3>
+              <small>امکان کار آفلاین</small>
+            </div>
+            <ol>
+              <li><b>«شروع بدون حساب» را بزنید.</b> دفتر روی همین گوشی آمادهٔ استفاده است.</li>
+              <li>
+                <b>اولین فروش را ثبت کنید.</b> مشتری و کالا را انتخاب کنید، تخفیف را وارد کنید و مبلغ نهایی را
+                ببینید.
+              </li>
+              <li>
+                <b>از دفتر پشتیبان بگیرید.</b> در «میز کار» به «پشتیبان و بازیابی» بروید و فایل را با رمز نگه دارید.
+              </li>
+            </ol>
+          </article>
+        </div>
+      </section>
+      <section class="wrap section" id="features" aria-labelledby="features-title">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">امکانات دفتر روی گوشی</span>
+            <h2 id="features-title">از ثبت فروش تا تسویه</h2>
+          </div>
+          <p>فهرست کالاها، حساب مشتری و سررسید پرداخت را کنار فاکتورهای روزانه نگه دارید.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <i
+              ><svg><use href="#i-receipt" /></svg
+            ></i>
+            <h3>فاکتور، بدون پیچیدگی</h3>
+            <p>مشتری را انتخاب کنید، کالاها را اضافه کنید و پیش از ثبت، همه‌چیز را مرور کنید.</p>
+            <div class="feature-tags"><span>فروش و خرید</span><span>پیش‌فاکتور</span><span>دریافت جزئی</span></div>
+          </article>
+          <article class="feature">
+            <i
+              ><svg><use href="#i-people" /></svg
+            ></i>
+            <h3>حساب مشتری، در دسترس</h3>
+            <p>اطلاعات تماس، خریدها و مانده حساب هر طرف حساب را یک‌جا نگه دارید.</p>
+            <div class="feature-tags"><span>مشتری و تأمین‌کننده</span><span>سقف اعتبار</span></div>
+          </article>
+          <article class="feature">
+            <i
+              ><svg><use href="#i-box" /></svg
+            ></i>
+            <h3>کالاها، زیر نظر شما</h3>
+            <p>از قیمت و موجودی تا گردش ورود و خروج؛ بدانید چه دارید و چه باید بخرید.</p>
+            <div class="feature-tags"><span>گردش موجودی</span><span>لیست خرید</span></div>
+          </article>
+          <article class="feature">
+            <i
+              ><svg><use href="#i-wallet" /></svg
+            ></i>
+            <h3>دخل‌وخرج، روشن‌تر</h3>
+            <p>دریافت، پرداخت، طلب و بدهی را ثبت کنید و تسویه‌ها را به‌موقع پیگیری کنید.</p>
+            <div class="feature-tags"><span>چک</span><span>اقساط</span><span>هزینه‌های تکراری</span></div>
+          </article>
+          <article class="feature">
+            <i
+              ><svg><use href="#i-calendar" /></svg
+            ></i>
+            <h3>سررسید، به وقت شما</h3>
+            <p>با تقویم شمسی، انتخاب روز و پیگیری کارها، برنامه روزتان را مرتب نگه دارید.</p>
+            <div class="feature-tags"><span>تقویم شمسی</span><span>یادآوری</span><span>پیگیری</span></div>
+          </article>
+          <article class="feature">
+            <i
+              ><svg><use href="#i-chart" /></svg
+            ></i>
+            <h3>تصمیم، با دید بهتر</h3>
+            <p>جریان نقدی را ببینید، برای هزینه‌ها بودجه بگذارید و هدف فروش تعیین کنید.</p>
+            <div class="feature-tags"><span>گزارش نقدی</span><span>بودجه</span><span>خروجی جدولی</span></div>
+          </article>
+        </div>
+      </section>
+      <section class="workflow" id="start" aria-labelledby="start-title">
+        <div class="wrap section workflow-grid">
+          <div class="workflow-copy">
+            <span class="eyebrow">راهنمای نصب</span>
+            <h2 id="start-title">چطور شروع کنم؟</h2>
+            <p>
+              اگر آوان را از قبل دارید، اول از دفترتان پشتیبان بگیرید. فایل نصب جدید را روی نسخهٔ رسمی قبلی نصب کنید
+              و برنامه را حذف نکنید.
+            </p>
+            <a class="workflow-link" href="#backup"
+              >راهنمای پشتیبان‌گیری <svg aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="count">۱</span>
+              <div>
+                <h3>آوان را روی گوشی نصب کنید</h3>
+                <p>
+                  <a
+                    class="apk-link"
+                    href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.2.0/avvan-business-2.2.0.apk"
+                    >فایل نصب اندروید</a
+                  >
+                  را بگیرید، باز کنید و نصب را تأیید کنید.
+                </p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="count">۲</span>
+              <div>
+                <h3>فضای کار را انتخاب کنید</h3>
+                <p>«شروع بدون حساب» را بزنید یا با حساب آوان وارد شوید و سازمانتان را انتخاب کنید.</p>
+              </div>
+            </article>
+            <article class="step">
+              <span class="count">۳</span>
+              <div>
+                <h3>کار روزانه را شروع کنید</h3>
+                <p>
+                  در دفتر روی گوشی مشتری و کالا را اضافه کنید و اولین فاکتور را بسازید. در ابر سازمان، بخش‌های
+                  پرکاربرد را به دسترسی سریع بیاورید.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section appearance" id="appearance" aria-labelledby="appearance-title">
+        <div class="appearance-panel">
+          <div class="preview-card" id="theme-preview">
+            <small>هدف فروش این ماه</small><strong>۶۵٬۰۰۰٬۰۰۰ <span>تومان</span></strong>
+            <div class="preview-bar"><b></b><span>۶۵٪ از هدف</span></div>
+            <span class="sample">کارت نمایشی با اعداد نمونه</span>
+          </div>
+          <div class="appearance-note">
+            <svg><use href="#i-spark" /></svg>رنگ دلخواهتان را امتحان کنید
+          </div>
+        </div>
+        <div class="appearance-copy">
+          <span class="eyebrow">ظاهر برنامه</span>
+          <h2 id="appearance-title">آوان به رنگ دلخواه شما</h2>
+          <p>یکی از شش رنگ و حالت روشن یا تاریک را انتخاب کنید. نتیجه را روی کارت نمونه و پیش‌نمایش گوشی ببینید.</p>
+          <div class="mode-picker" role="group" aria-label="تم پیش‌نمایش">
+            <button data-mode="dark" aria-pressed="true">
+              <svg><use href="#i-moon" /></svg>تاریک</button
+            ><button data-mode="light" aria-pressed="false">
+              <svg><use href="#i-sun" /></svg>روشن
+            </button>
+          </div>
+          <div class="swatches" role="group" aria-label="رنگ پیش‌نمایش">
+            <button
+              style="--swatch: #b5ccf6"
+              data-palette="silver"
+              aria-label="سیلور آوان"
+              aria-pressed="true"
+            ></button
+            ><button
+              style="--swatch: #72d5e8"
+              data-palette="ocean"
+              aria-label="اقیانوس"
+              aria-pressed="false"
+            ></button
+            ><button style="--swatch: #cab1ff" data-palette="violet" aria-label="بنفش" aria-pressed="false"></button
+            ><button
+              style="--swatch: #84dcb5"
+              data-palette="emerald"
+              aria-label="زمرد"
+              aria-pressed="false"
+            ></button
+            ><button style="--swatch: #f0c784" data-palette="amber" aria-label="کهربا" aria-pressed="false"></button
+            ><button style="--swatch: #f0b0c9" data-palette="rose" aria-label="رز" aria-pressed="false"></button>
+          </div>
+          <p class="palette-label" id="palette-name" aria-live="polite">رنگ انتخاب‌شده: سیلور آوان</p>
+        </div>
+      </section>
+      <section class="wrap safe-copy" id="backup" aria-labelledby="backup-title">
+        <div class="lock-mark">
+          <svg aria-hidden="true"><use href="#i-shield" /></svg>
+        </div>
+        <div>
+          <h2 id="backup-title">پشتیبان دفتر، با رمز خودتان</h2>
+          <p>
+            از «میز کار» به «پشتیبان و بازیابی» بروید. برای فایل جدید رمزی با حداقل ۱۲ نویسه انتخاب کنید و آن را جدا
+            از فایل نگه دارید. بدون این رمز، فایل جدید قابل بازیابی نیست.
+          </p>
+        </div>
+        <a class="button" id="restore-link" href="#restore"
+          >بازیابی فایل قدیمی <svg aria-hidden="true"><use href="#i-arrow" /></svg
+        ></a>
+      </section>
+      <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
+        <div class="faq-intro">
+          <span class="eyebrow">راهنمای استفاده</span>
+          <h2 id="faq-title">پرسش‌های رایج</h2>
+          <p>نصب برنامه، دسترسی به اطلاعات سازمان و نگهداری از دفتر روی گوشی</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>آوان روی چه دستگاه‌هایی نصب می‌شود؟</summary>
+            <p>
+              برای نصب به گوشی یا تبلت اندرویدی با اندروید ۷ یا بالاتر نیاز دارید. فایل با پسوند APK را روی همان
+              دستگاه باز کنید.
+            </p>
+          </details>
+          <details>
+            <summary>آیا شروع بدون حساب به اینترنت نیاز دارد؟</summary>
+            <p>
+              پس از نصب، «شروع بدون حساب» را انتخاب کنید تا کارهای دفتر روی گوشی را به‌صورت آفلاین انجام دهید. برای
+              ورود به حساب و دسترسی به اطلاعات سازمان به اینترنت نیاز دارید.
+            </p>
+          </details>
+          <details>
+            <summary>کدام اطلاعات با دسکتاپ همگام می‌شوند؟</summary>
+            <p>
+              تغییرات تأییدشده در ابر سازمان بعد از همگام‌سازی در دسکتاپ دیده می‌شوند. موارد قابل مشاهده و ویرایش به
+              مجوز شما و بخش‌های فعال سازمان بستگی دارد. اطلاعات دفتر روی گوشی مستقل می‌ماند.
+            </p>
+          </details>
+          <details id="restore">
+            <summary>پشتیبان قبلی من رمز ندارد. چطور آن را برگردانم؟</summary>
+            <p>
+              در همان دفتر ابتدا از اطلاعات فعلی پشتیبان بگیرید. در «میز کار»، «پشتیبان و بازیابی» را باز و فایل
+              قدیمی را انتخاب کنید. کادر رمز را خالی بگذارید و پیش از تأیید جایگزینی، تعداد موارد را بررسی کنید.
+            </p>
+          </details>
+          <details>
+            <summary>برای ارتقا باید برنامه را حذف کنم؟</summary>
+            <p>
+              خیر. ابتدا از دفتر پشتیبان بگیرید و نسخهٔ جدید را روی نسخهٔ رسمی قبلی نصب کنید. حذف برنامه ممکن است باعث
+              از دست رفتن دفتر روی گوشی شود.
+            </p>
+          </details>
+          <details>
+            <summary>یادآوری‌ها همیشه سرِ ساعت نمایش داده می‌شوند؟</summary>
+            <p>
+              مجوز اعلان باید فعال باشد. تنظیمات باتری و اجرای پس‌زمینه Android می‌تواند روی زمان نمایش اثر بگذارد.
+              یادآوری‌ها هشدار دقیق ساعتی نیستند.
+            </p>
+          </details>
+          <details>
+            <summary>فاکتورها به سامانه مؤدیان ارسال می‌شوند؟</summary>
+            <p>
+              این نسخه برای مدیریت و ثبت داخلی کسب‌وکار است و اتصال سامانه مؤدیان یا حسابداری دوبل ندارد. گزارش
+              جریان نقدی نیز با سود حسابداری متفاوت است.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="wrap download-block" id="download" aria-labelledby="download-title">
+        <div class="install-main">
+          <img src="avvan-logo.webp" alt="" width="64" height="64" loading="lazy" />
+          <h2 id="download-title">دانلود آوان همراه</h2>
+          <p>
+            نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi> · <span class="apk-size">۴۶٫۳ مگابایت</span> · اندروید ۷
+            به بالا
+          </p>
+          <div class="install-actions">
+            <a
+              class="button primary apk-link"
+              href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.2.0/avvan-business-2.2.0.apk"
+              ><svg aria-hidden="true"><use href="#i-download" /></svg>دریافت فایل نصب</a
+            ><button id="copy-install" class="button" type="button">
+              <svg aria-hidden="true"><use href="#i-link" /></svg>کپی لینک نصب
+            </button>
+          </div>
+          <p id="copy-note" role="status"></p>
+          <a href="https://github.com/avvanpardaz/avvan-mobile/releases/latest" class="download-secondary"
+            >تغییرات آخرین نسخه <svg aria-hidden="true"><use href="#i-arrow" /></svg
+          ></a>
+        </div>
+        <div class="scan">
+          <img src="avvan-install.png" width="164" height="164" alt="کد QR صفحهٔ نصب آوان همراه" loading="lazy" /><b
+            >دریافت روی گوشی</b
+          ><span>با دوربین گوشی اسکن کنید</span>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <a class="brand" href="#"
+        ><img src="avvan-logo.webp" alt="" width="35" height="35" loading="lazy" /><b>آوان پرداز</b></a
+      >
+      <p>© <span id="copyright-year">۱۴۰۵</span> آوان پرداز · تمامی حقوق محفوظ است.</p>
+      <div class="footer-links">
+        <a href="#features">امکانات</a><a href="#start">راهنمای نصب</a><a href="#faq">پرسش‌ها</a>
+      </div>
+    </footer>
+    <div class="bottom-download" id="bottom-download">
+      <div>
+        <b>آوان همراه</b><small>نسخهٔ <bdi class="version" dir="ltr">۲.۱.۰</bdi> · اندروید</small>
+      </div>
+      <a
+        class="button primary apk-link"
+        href="https://github.com/avvanpardaz/avvan-mobile/releases/download/v2.2.0/avvan-business-2.2.0.apk"
+        >دریافت برنامه <svg><use href="#i-download" /></svg
+      ></a>
+    </div>
+    <script>
+      (() => {
+        'use strict';
+        const $ = (s) => document.querySelector(s),
+          $$ = (s) => [...document.querySelectorAll(s)];
+        const fa = new Intl.NumberFormat('fa-IR');
+        const stored = (key) => {
+          try {
+            return localStorage.getItem(key);
+          } catch {
+            return null;
+          }
+        };
+        const save = (key, value) => {
+          try {
+            localStorage.setItem(key, value);
+          } catch {}
+        };
+        function siteTheme(mode) {
+          document.documentElement.dataset.theme = mode;
+          $('#site-theme').setAttribute('aria-label', mode === 'dark' ? 'انتخاب تم روشن' : 'انتخاب تم تاریک');
+          $('meta[name="theme-color"]').content = mode === 'dark' ? '#080f1c' : '#f5f7fc';
+        }
+        siteTheme(stored('avvan-site-theme') === 'light' ? 'light' : 'dark');
+        $('#site-theme').addEventListener('click', () => {
+          const mode = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          siteTheme(mode);
+          save('avvan-site-theme', mode);
+        });
+        const menu = $('#navigation'),
+          toggle = $('#menu-toggle');
+        function closeMenu() {
+          menu.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'باز کردن منو');
+        }
+        toggle.addEventListener('click', () => {
+          const open = menu.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.setAttribute('aria-label', open ? 'بستن منو' : 'باز کردن منو');
+        });
+        $$('#navigation a').forEach((a) => a.addEventListener('click', closeMenu));
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') closeMenu();
+        });
+        const demoNames = {
+          home: 'گزارش امروز',
+          invoice: 'فاکتور تازه',
+          calendar: 'تقویم و سررسیدها',
+          office: 'گروه بازرگانی آفتاب',
+        };
+        function demoView(name) {
+          if (!Object.prototype.hasOwnProperty.call(demoNames, name)) return;
+          $$('.demo-view').forEach((v) => {
+            const active = v.id === 'demo-' + name;
+            v.classList.toggle('active', active);
+            v.hidden = !active;
+          });
+          $$('[data-demo]').forEach((b) => {
+            const active = b.dataset.demo === name;
+            b.setAttribute('aria-selected', String(active));
+            b.tabIndex = active ? 0 : -1;
+          });
+          $('#demo-title').textContent = demoNames[name];
+          $('#demo-space').textContent = name === 'office' ? 'ابر سازمان' : 'دفتر روی گوشی';
+          $('#demo-' + name).scrollTop = 0;
+        }
+        $$('[data-demo]').forEach((b) => b.addEventListener('click', () => demoView(b.dataset.demo)));
+        $$('[data-open-demo]').forEach((b) => b.addEventListener('click', () => demoView(b.dataset.openDemo)));
+        $('.phone-tabs').addEventListener('keydown', (e) => {
+          if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+          const tabs = $$('[data-demo]'),
+            index = tabs.findIndex((b) => b.getAttribute('aria-selected') === 'true');
+          const next =
+            e.key === 'Home'
+              ? 0
+              : e.key === 'End'
+                ? tabs.length - 1
+                : (index + (e.key === 'ArrowLeft' ? 1 : -1) + tabs.length) % tabs.length;
+          e.preventDefault();
+          demoView(tabs[next].dataset.demo);
+          tabs[next].focus();
+        });
+        let qty = 1;
+        function quantity() {
+          $('#qty-value').textContent = fa.format(qty);
+          $('#invoice-total').textContent = fa.format(qty * 850000);
+          $('#qty-less').disabled = qty === 1;
+          $('#qty-more').disabled = qty === 99;
+          $('#invoice-message').textContent = 'تعداد را تغییر دهید و جمع فاکتور را ببینید.';
+        }
+        $('#qty-more').addEventListener('click', () => {
+          if (qty < 99) {
+            qty++;
+            quantity();
+          }
+        });
+        $('#qty-less').addEventListener('click', () => {
+          if (qty > 1) {
+            qty--;
+            quantity();
+          }
+        });
+        $('#review-invoice').addEventListener('click', () => {
+          $('#invoice-message').textContent =
+            'جمع ' +
+            fa.format(qty) +
+            ' بسته: ' +
+            fa.format(qty * 850000) +
+            ' تومان. این یک پیش‌نمایش است؛ برای ثبت فاکتور، آوان را نصب کنید.';
+        });
+        quantity();
+        const palettes = {
+          silver: ['سیلور آوان', '#b5ccf6', '#345b98'],
+          ocean: ['اقیانوس', '#72d5e8', '#096c82'],
+          violet: ['بنفش', '#cab1ff', '#7444b0'],
+          emerald: ['زمرد', '#84dcb5', '#19744f'],
+          amber: ['کهربا', '#f0c784', '#925e12'],
+          rose: ['رز', '#f0b0c9', '#a23f64'],
+        };
+        let phoneMode = 'dark',
+          palette = 'silver';
+        function paint() {
+          const color = palettes[palette][phoneMode === 'dark' ? 1 : 2];
+          [$('#demo-phone'), $('#theme-preview')].forEach((el) => {
+            el.style.setProperty('--p-accent', color);
+            el.style.setProperty('--p-bg', phoneMode === 'dark' ? '#0c1525' : '#f4f7fc');
+            el.style.setProperty('--p-panel', phoneMode === 'dark' ? '#15233a' : '#fff');
+            el.style.setProperty('--p-text', phoneMode === 'dark' ? '#eef4ff' : '#172842');
+            el.style.setProperty('--p-muted', phoneMode === 'dark' ? '#9fb1ca' : '#526680');
+            el.style.setProperty('--p-line', phoneMode === 'dark' ? '#293b55' : '#d5dfed');
+            el.style.setProperty('--p-on', phoneMode === 'dark' ? '#11233e' : '#fff');
+          });
+          $('#demo-phone').dataset.mode = phoneMode;
+          $$('.mode-picker [data-mode]').forEach((b) =>
+            b.setAttribute('aria-pressed', String(b.dataset.mode === phoneMode)),
+          );
+          $$('[data-palette]').forEach((b) =>
+            b.setAttribute('aria-pressed', String(b.dataset.palette === palette)),
+          );
+          $('#palette-name').textContent = 'رنگ انتخاب‌شده: ' + palettes[palette][0];
+        }
+        $$('[data-palette]').forEach((b) =>
+          b.addEventListener('click', () => {
+            palette = b.dataset.palette;
+            paint();
+          }),
+        );
+        $$('.mode-picker [data-mode]').forEach((b) =>
+          b.addEventListener('click', () => {
+            phoneMode = b.dataset.mode;
+            paint();
+          }),
+        );
+        paint();
+        try {
+          const formatter = new Intl.DateTimeFormat('en-US-u-ca-persian', {
+              timeZone: 'Asia/Tehran',
+              year: 'numeric',
+              month: 'numeric',
+              day: 'numeric',
+            }),
+            now = new Date(),
+            parts = Object.fromEntries(formatter.formatToParts(now).map((p) => [p.type, p.value])),
+            day = Number(parts.day),
+            year = Number(parts.year);
+          const civil = Object.fromEntries(
+            new Intl.DateTimeFormat('en-US-u-ca-gregory', {
+              timeZone: 'Asia/Tehran',
+              year: 'numeric',
+              month: 'numeric',
+              day: 'numeric',
+            })
+              .formatToParts(now)
+              .map((p) => [p.type, p.value]),
+          );
+          const noon = new Date(Date.UTC(Number(civil.year), Number(civil.month) - 1, Number(civil.day), 12));
+          const iranDay = Number(formatter.formatToParts(noon).find((p) => p.type === 'day').value);
+          const start = new Date(noon.getTime() - (iranDay - 1) * 86400000),
+            dow = (start.getUTCDay() + 1) % 7;
+          const monthLabel = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {
+            timeZone: 'Asia/Tehran',
+            month: 'long',
+          }).format(now);
+          const monthName = monthLabel + ' ' + new Intl.NumberFormat('fa-IR', {useGrouping: false}).format(year);
+          $('#calendar-month').textContent = monthName;
+          $('#copyright-year').textContent = fa.format(year).replace(/٬/g, '');
+          const grid = $('#calendar-grid');
+          ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'].forEach((d) => {
+            const label = document.createElement('span');
+            label.className = 'weekday';
+            label.textContent = d;
+            grid.append(label);
+          });
+          for (let i = 0; i < dow; i++) grid.append(document.createElement('span'));
+          for (let i = 0; i < 31; i++) {
+            const date = new Date(start.getTime() + i * 86400000),
+              dateParts = Object.fromEntries(formatter.formatToParts(date).map((p) => [p.type, p.value]));
+            if (dateParts.month !== parts.month) break;
+            const button = document.createElement('button');
+            button.textContent = fa.format(i + 1);
+            button.setAttribute('aria-label', fa.format(i + 1) + ' ' + monthName);
+            button.setAttribute('aria-pressed', String(i + 1 === day));
+            if (i + 1 === day) button.className = 'chosen today';
+            button.addEventListener('click', () => {
+              grid.querySelectorAll('button').forEach((b) => {
+                b.classList.remove('chosen');
+                b.setAttribute('aria-pressed', 'false');
+              });
+              button.classList.add('chosen');
+              button.setAttribute('aria-pressed', 'true');
+              $('#selected-date').textContent = fa.format(i + 1) + ' ' + monthName;
+            });
+            grid.append(button);
+          }
+          $('#selected-date').textContent = fa.format(day) + ' ' + monthName;
+        } catch {
+          $('#calendar-month').textContent = 'تقویم شمسی در برنامه';
+          $('#selected-date').textContent = 'سررسیدها در یک نگاه';
+        }
+        const guideSwitches = $$('[data-space]');
+        function setSpace(picked) {
+          for (const button of guideSwitches) {
+            const active = button === picked;
+            button.setAttribute('aria-pressed', String(active));
+            document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+          }
+        }
+        guideSwitches.forEach((b) => b.addEventListener('click', () => setSpace(b)));
+        setSpace(guideSwitches[0]);
+        $('#try-demo').addEventListener('click', () => {
+          demoView('invoice');
+          $('#tab-invoice').focus({ preventScroll: true });
+        });
+        $('#restore-link').addEventListener('click', () => {
+          $('#restore').open = true;
+        });
+        if (location.hash === '#restore') $('#restore').open = true;
+        const shortUrl = 'https://avvanpardaz.github.io/avvan-mobile/#download';
+        $('#copy-install').addEventListener('click', async () => {
+          const status = $('#copy-note');
+          try {
+            await navigator.clipboard.writeText(shortUrl);
+            status.textContent = 'لینک صفحهٔ نصب کپی شد.';
+          } catch {
+            const field = document.createElement('input');
+            field.value = shortUrl;
+            field.dir = 'ltr';
+            field.readOnly = true;
+            field.setAttribute('aria-label', 'نشانی صفحهٔ نصب');
+            status.replaceChildren('برای کپی، نشانی را انتخاب کنید.', field);
+            field.select();
+          }
+        });
+        const sticky = $('#bottom-download');
+        function syncSticky() {
+          const show =
+            $('.hero').getBoundingClientRect().bottom <= 0 &&
+            $('#download').getBoundingClientRect().top > innerHeight;
+          sticky.classList.toggle('visible', show);
+          sticky.inert = !show;
+        }
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(syncSticky);
+          observer.observe($('.hero'));
+          observer.observe($('#download'));
+        } else addEventListener('scroll', syncSticky, { passive: true });
+        syncSticky();
+        if (location.protocol === 'https:') {
+          const controller = new AbortController(),
+            timeout = setTimeout(() => controller.abort(), 8000);
+          const root = 'https://github.com/avvanpardaz/avvan-mobile/releases/download/';
+          const newer = (value, floor) => {
+            const a = value.split('.').map(Number),
+              b = floor.split('.').map(Number);
+            for (let i = 0; i < 3; i++) if (a[i] !== b[i]) return a[i] > b[i];
+            return true;
+          };
+          fetch('https://api.github.com/repos/avvanpardaz/avvan-mobile/releases/latest', {
+            headers: { Accept: 'application/vnd.github+json' },
+            signal: controller.signal,
+            credentials: 'omit',
+            referrerPolicy: 'no-referrer',
+          })
+            .then((r) => {
+              if (!r.ok) throw Error('unavailable');
+              return r.json();
+            })
+            .then((release) => {
+              if (release.draft !== false || release.prerelease !== false || !Array.isArray(release.assets)) return;
+              const tag = release.tag_name;
+              if (!/^v\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(tag)) return;
+              const version = tag.slice(1);
+              if (!newer(version, '2.2.0')) return;
+              const name = 'avvan-business-' + version + '.apk',
+                url = root + tag + '/' + name;
+              const asset = release.assets.find(
+                (a) => a.name === name && a.state === 'uploaded' && a.browser_download_url === url,
+              );
+              if (!asset || !Number.isSafeInteger(asset.size) || asset.size < 1) return;
+              $$('.apk-link').forEach((a) => (a.href = url));
+              $$('.version').forEach((e) => (e.textContent = version.replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d])));
+              $$('.apk-size').forEach(
+                (e) => (e.textContent = fa.format(Math.round(asset.size / 100000) / 10) + ' مگابایت'),
+              );
+            })
+            .catch(() => {})
+            .finally(() => clearTimeout(timeout));
+        }
+      })();
+    </script>
+  </body>
+</html>
+
